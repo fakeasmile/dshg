@@ -7,12 +7,35 @@ from __future__ import annotations
 
 import argparse
 import json
+import unicodedata
 from pathlib import Path
 from typing import Dict, List, Tuple
 
 import numpy as np
 import torch
 import torch.nn as nn
+
+STOP_TOKENS = {
+    "的", "了", "是", "在", "我", "你", "他", "她", "它", "们", "这", "那",
+    "有", "和", "就", "都", "也", "很", "吗", "吧", "啊", "呢", "呀", "哦",
+    "嗯", "个", "一", "与", "及", "或", "而", "但", "却", "又", "还", "被",
+    "把", "让", "给", "对", "从", "到", "于", "为", "以", "因", "所", "其",
+    "之", "者", "着", "过", "地", "得",
+}
+
+
+def is_content_token(tokenizer, token_id: int, cache: Dict[int, bool]) -> bool:
+    if token_id in cache:
+        return cache[token_id]
+    s = tokenizer.decode([int(token_id)]).strip()
+    if not s:
+        ok = False
+    elif s in STOP_TOKENS:
+        ok = False
+    else:
+        ok = not all(ch.isspace() or unicodedata.category(ch).startswith("P") for ch in s)
+    cache[token_id] = ok
+    return ok
 
 
 def parse_args() -> argparse.Namespace:
@@ -77,6 +100,7 @@ def main() -> None:
     special_t = torch.tensor([int(i) for i in tokenizer.all_special_ids], device=device, dtype=torch.long)
 
     doc_max = np.zeros((len(texts), h), dtype=np.float32)
+    content_cache: Dict[int, bool] = {}
     starts = range(0, len(texts), args.batch_size)
     pbar = tqdm(starts, desc="pass1", unit="batch", leave=False, mininterval=1.0)
     for i in pbar:
@@ -88,8 +112,14 @@ def main() -> None:
             hidden = out.hidden_states[layer]
             _, act = sae((hidden - mean_t) / std_t)
         valid = enc["attention_mask"].bool() & ~torch.isin(enc["input_ids"], special_t)
+        valid_np = valid.cpu().numpy().copy()
+        ids_np = enc["input_ids"].cpu().tolist()
+        for b in range(valid_np.shape[0]):
+            for j in range(valid_np.shape[1]):
+                if valid_np[b, j] and not is_content_token(tokenizer, ids_np[b][j], content_cache):
+                    valid_np[b, j] = 0
         for b in range(hidden.shape[0]):
-            m = valid[b]
+            m = torch.tensor(valid_np[b], device=device, dtype=torch.bool)
             if m.any():
                 doc_max[i + b] = act[b][m].max(dim=0).values.float().cpu().numpy()
 
@@ -130,7 +160,11 @@ def main() -> None:
             _, act = sae((hidden - mean_t) / std_t)
         act = act[0]
         ids = enc["input_ids"][0].tolist()
-        valid = [j for j, (s, e) in enumerate(offsets) if e > s and ids[j] not in tokenizer.all_special_ids]
+        valid = [
+            j for j, (s, e) in enumerate(offsets)
+            if e > s and ids[j] not in tokenizer.all_special_ids
+            and is_content_token(tokenizer, ids[j], content_cache)
+        ]
         if not valid:
             continue
         for f, rank, doc_act in doc_to_feats[d]:
