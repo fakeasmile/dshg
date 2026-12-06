@@ -15,12 +15,12 @@ from typing import Any, Dict
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import read_jsonl, write_jsonl  # noqa: E402
+from common import SMOKE_DIR, read_jsonl, write_jsonl  # noqa: E402
 
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--out_dir", type=Path, required=True)
+    p.add_argument("--out_dir", type=Path, default=SMOKE_DIR)
     p.add_argument("--seed", type=int, default=7)
     args = p.parse_args()
 

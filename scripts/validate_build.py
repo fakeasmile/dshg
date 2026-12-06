@@ -9,12 +9,12 @@ from typing import Any, Dict, List
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import overlaps, read_jsonl  # noqa: E402
+from common import PILOT_DIR, overlaps, read_jsonl  # noqa: E402
 
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--out_dir", type=Path, required=True)
+    p.add_argument("--out_dir", type=Path, default=PILOT_DIR)
     args = p.parse_args()
 
     docs = {int(d["doc_id"]): d for d in read_jsonl(args.out_dir / "docs.jsonl")}

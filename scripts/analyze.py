@@ -1,11 +1,7 @@
 r"""Compute mirror statistics, FDR selection and pilot metrics (direction 1).
 
-Usage:
+Usage (defaults point at results\pilot):
     python scripts\analyze.py
-        --docs results\pilot\docs.jsonl
-        --candidates results\pilot\candidates.jsonl
-        --scores results\pilot\scores.jsonl
-        --out_dir results\pilot --q 0.1
 
 The main quantities:
     Δ_s(d) = logit(m3(x)) - logit(m3(x with s -> donor d))
@@ -26,7 +22,8 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
-    CONCEPT_JSON,
+    PILOT_CONCEPT_JSON,
+    PILOT_DIR,
     auroc,
     clipped_logit,
     cohen_d,
@@ -45,11 +42,11 @@ RowKey = Tuple[int, int, int]  # doc_id, cid, span_id
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Analyze FDR concept-span pilot")
-    p.add_argument("--docs", type=Path, required=True)
-    p.add_argument("--candidates", type=Path, required=True)
-    p.add_argument("--scores", type=Path, required=True)
-    p.add_argument("--concept_json", type=Path, default=CONCEPT_JSON)
-    p.add_argument("--out_dir", type=Path, required=True)
+    p.add_argument("--docs", type=Path, default=PILOT_DIR / "docs.jsonl")
+    p.add_argument("--candidates", type=Path, default=PILOT_DIR / "candidates.jsonl")
+    p.add_argument("--scores", type=Path, default=PILOT_DIR / "scores.jsonl")
+    p.add_argument("--concept_json", type=Path, default=PILOT_CONCEPT_JSON)
+    p.add_argument("--out_dir", type=Path, default=PILOT_DIR)
     p.add_argument("--q", type=float, default=0.1)
     p.add_argument("--bootstrap", type=int, default=500)
     p.add_argument("--min_pairs", type=int, default=10)

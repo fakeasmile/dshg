@@ -12,12 +12,12 @@ except Exception:  # noqa: BLE001
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import read_jsonl  # noqa: E402
+from common import PILOT_DIR, read_jsonl  # noqa: E402
 
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--out_dir", type=Path, required=True)
+    p.add_argument("--out_dir", type=Path, default=PILOT_DIR)
     p.add_argument("--min_len", type=int, default=5)
     p.add_argument("--limit", type=int, default=15)
     args = p.parse_args()

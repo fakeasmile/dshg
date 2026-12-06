@@ -1,10 +1,10 @@
 r"""Build pilot candidates, controls, donors and variant texts for direction 1.
 
-Usage (Windows, from D:\dshg):
-    python scripts\build_pilot.py --n_docs 500 --out_dir results\pilot
+Usage (defaults reproduce results\pilot):
+    python scripts\build_pilot.py
 
 Outputs:
-    docs.jsonl        one row per selected ToxiCN test document
+    docs.jsonl        one row per selected ToxiCN train document
     candidates.jsonl  one row per (doc, concept, candidate span)
     views.jsonl       four variant texts per candidate row
 """
@@ -21,10 +21,11 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple
 # Make "common" importable when running this file directly.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
-    CONCEPT_JSON,
     FALLBACK_CHARS,
     LEXICON_DIR,
-    STATE_TEST,
+    PILOT_CONCEPT_JSON,
+    PILOT_DIR,
+    STATE_TRAIN,
     TOXICN_TEST,
     TOXICN_TRAIN,
     any_overlap,
@@ -49,11 +50,11 @@ from common import (  # noqa: E402
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Build pilot candidates/views for FDR concept-span evidence")
-    p.add_argument("--out_dir", type=Path, default=Path("results/pilot"))
-    p.add_argument("--toxicn_test", type=Path, default=TOXICN_TEST)
-    p.add_argument("--toxicn_train", type=Path, default=TOXICN_TRAIN)
-    p.add_argument("--state_test", type=Path, default=STATE_TEST)
-    p.add_argument("--concept_json", type=Path, default=CONCEPT_JSON)
+    p.add_argument("--out_dir", type=Path, default=PILOT_DIR)
+    p.add_argument("--toxicn_test", type=Path, default=TOXICN_TRAIN, help="document pool (pilot: train)")
+    p.add_argument("--toxicn_train", type=Path, default=TOXICN_TEST, help="donor pool (pilot: test)")
+    p.add_argument("--state_test", type=Path, default=STATE_TRAIN, help="gold annotations (pilot: STATE train)")
+    p.add_argument("--concept_json", type=Path, default=PILOT_CONCEPT_JSON)
     p.add_argument("--lexicon_dir", type=Path, default=LEXICON_DIR)
     p.add_argument("--n_docs", type=int, default=500)
     p.add_argument("--max_concepts", type=int, default=5)

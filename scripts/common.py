@@ -27,12 +27,15 @@ if _omp is not None:
 # ---------------------------------------------------------------------------
 # Default paths (Windows workspace). Override with CLI flags elsewhere.
 # ---------------------------------------------------------------------------
-WORKSPACE = Path(r"D:\dshg")
+# Repo root: D:\dshg on Windows, ~/autodl-tmp/dshg on AutoDL.
+WORKSPACE = Path(__file__).resolve().parents[1]
+# Local-only source tree (not present on AutoDL).
 FSCBM = Path(r"D:\fscbm")
 
 TOXICN_TEST = WORKSPACE / "data" / "raw" / "TOXICN" / "test.json"
 TOXICN_TRAIN = WORKSPACE / "data" / "raw" / "TOXICN" / "train.json"
 STATE_TEST = WORKSPACE / "data" / "raw" / "STATE-ToxiCN" / "test.json"
+STATE_TRAIN = WORKSPACE / "data" / "raw" / "STATE-ToxiCN" / "train.json"
 LEXICON_DIR = WORKSPACE / "data" / "raw" / "TOXICN" / "lexicon"
 
 CONCEPT_JSON = (
@@ -43,10 +46,20 @@ CONCEPT_JSON = (
     / "glm-4-9b-chat"
     / "concept_test_glm-4-9b-chat_v2_3level.json"
 )
+PILOT_CONCEPT_JSON = (
+    FSCBM
+    / "data"
+    / "processed"
+    / "TOXICN"
+    / "glm-4-9b-chat"
+    / "concept_train_glm-4-9b-chat_v2_3level.json"
+)
 ADJ_CSV = WORKSPACE / "data" / "concepts" / "concepts.csv"
 HUMAN_CSV = FSCBM / "xai" / "annotation" / "concept_fidelity_manual.csv"
 
-MODEL_DIR = FSCBM / "models" / "glm-4-9b-chat"
+RESULTS_DIR = WORKSPACE / "results"
+PILOT_DIR = RESULTS_DIR / "pilot"
+SMOKE_DIR = RESULTS_DIR / "smoke"
 
 # The 9B scorer runs on AutoDL, not on the Windows box.
 LLM_MODEL_PATH = Path("/root/autodl-tmp/glm-4-9b-chat")

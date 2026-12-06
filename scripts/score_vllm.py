@@ -1,10 +1,7 @@
 r"""Score variant texts with GLM-4-9B-Chat via vLLM (direction 1).
 
-Run on the 32G AutoDL box:
-    python score_vllm.py
-        --views results/pilot/views.jsonl
-        --out   results/pilot/scores.jsonl
-        --model_path /root/autodl-tmp/glm-4-9b-chat
+Run from the repo root on the 32G AutoDL box (no path arguments needed):
+    python scripts/score_vllm.py
 
 The prompt, verbalizer and model-loading settings are copied from
 D:\fscbm\scripts\generate_concept_vectors.py so that m3 is comparable.
@@ -21,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
     ADJ_CSV,
     LLM_MODEL_PATH,
+    PILOT_DIR,
     build_chat_messages,
     load_concepts,
     read_jsonl,
@@ -30,15 +28,15 @@ from common import (  # noqa: E402
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Score variant texts with vLLM")
-    p.add_argument("--views", type=Path, required=True)
-    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--views", type=Path, default=PILOT_DIR / "views.jsonl")
+    p.add_argument("--out", type=Path, default=PILOT_DIR / "scores.jsonl")
     p.add_argument("--model_path", type=Path, default=LLM_MODEL_PATH)
     p.add_argument("--concepts_csv", type=Path, default=ADJ_CSV)
     p.add_argument("--limit", type=int, default=0, help="0 = all pending views")
     p.add_argument("--batch_size", type=int, default=128)
     p.add_argument("--gpu_memory_utilization", type=float, default=0.85)
     p.add_argument("--max_model_len", type=int, default=1024)
-    p.add_argument("--resume", action="store_true")
+    p.add_argument("--resume", action=argparse.BooleanOptionalAction, default=True)
     p.add_argument("--dry_run", action="store_true")
     p.add_argument("--check", action="store_true", help="check model/views/concepts/env, do not load the model")
     return p.parse_args()

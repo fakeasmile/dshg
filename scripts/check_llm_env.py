@@ -1,8 +1,7 @@
 r"""Check the AutoDL LLM scoring environment before loading the 9B model.
 
-Run from the repo root:
-    python scripts/check_llm_env.py --model_path /root/autodl-tmp/glm-4-9b-chat
-        --views results/pilot/views.jsonl --concepts_csv data/concepts/concepts.csv
+Run from the repo root (no path arguments needed):
+    python scripts/check_llm_env.py
 """
 from __future__ import annotations
 
@@ -13,14 +12,21 @@ from typing import List
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import build_chat_messages, load_concepts, read_jsonl  # noqa: E402
+from common import (  # noqa: E402
+    ADJ_CSV,
+    LLM_MODEL_PATH,
+    PILOT_DIR,
+    build_chat_messages,
+    load_concepts,
+    read_jsonl,
+)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
-    p.add_argument("--model_path", type=Path, default=Path("/root/autodl-tmp/glm-4-9b-chat"))
-    p.add_argument("--views", type=Path, default=Path("views.jsonl"))
-    p.add_argument("--concepts_csv", type=Path, default=Path("concepts.csv"))
+    p.add_argument("--model_path", type=Path, default=LLM_MODEL_PATH)
+    p.add_argument("--views", type=Path, default=PILOT_DIR / "views.jsonl")
+    p.add_argument("--concepts_csv", type=Path, default=ADJ_CSV)
     return p.parse_args()
 
 
