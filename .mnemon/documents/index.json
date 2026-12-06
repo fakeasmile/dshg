@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "644aba77-e4f4-477c-a271-8de212611e35",
+      "title": "CBM 解释效度论文：三条候选方向、排序与一个月实验方案",
+      "description": "从 14 轮访谈与仓库实测数字中收敛出的三条 CBM 研究方向的机制、主结果、风险、排序与 Day 0–10 判据；含已验证基线数字与复用路径。",
+      "status": "active",
+      "filename": "cbm-644aba77.md",
+      "relativePath": "documents/active/cbm-644aba77.md",
+      "sourcePaths": [
+        "docs/研究方向建议.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9270df48-bb8c-4b05-97be-64b2364b8dd9"
+      ],
+      "createdAt": "2026-12-06T03:13:50.817Z",
+      "updatedAt": "2026-12-06T03:13:50.817Z",
+      "lastAccessedAt": "2026-12-06T03:28:44.015Z",
+      "revision": 1,
+      "contentHash": "c25f14220ee88038e03ad9f02d48b85c27568099d3943e8fd72170adad025a18",
+      "sizeBytes": 7263,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8006d657-75ce-48c6-a1a8-5aa998a629b3",
+      "title": "CBM 解释效度论文 v2：从现象驱动转向机制/程序驱动（ScAle + CORAL）",
+      "description": "记录 v1 方案被否决的原因（现象频率不受控）与 v2 的三条机制/程序方向、排序、约束、判据与关键数字；衔接既有 v1 文档 644aba77。",
+      "status": "active",
+      "filename": "cbm-v2-scale-coral-8006d657.md",
+      "relativePath": "documents/active/cbm-v2-scale-coral-8006d657.md",
+      "sourcePaths": [
+        "docs/研究方向建议-v2.md",
+        "docs/研究方向建议.md",
+        "docs/prompts.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c6adca56-5dfc-4838-8b97-8c3d33981745"
+      ],
+      "createdAt": "2026-12-06T03:29:03.226Z",
+      "updatedAt": "2026-12-06T03:29:03.226Z",
+      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "revision": 1,
+      "contentHash": "02613b2a5a6e67caafc4d51908c0a0d50e274470a07d1034c58cf345925c6bd1",
+      "sizeBytes": 7264,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "132996c6-ba98-4196-9612-8af57e957d93",
+      "title": "概念—片段 FDR 证据 pilot：实现、回归与判据（src/fdr_concept_span）",
+      "description": "记录 src/fdr_concept_span 七文件 pipeline 的接口与口径、已修复的 6 个 bug、合成的 smoke 数字、Day 7 Go/No-Go 与命令；衔接方向 1 研究方案文档 8006d657。",
+      "status": "active",
+      "filename": "fdr-pilot-src-fdr-concept-span-132996c6.md",
+      "relativePath": "documents/active/fdr-pilot-src-fdr-concept-span-132996c6.md",
+      "sourcePaths": [
+        "src/fdr_concept_span/README.md",
+        "src/fdr_concept_span/common.py",
+        "src/fdr_concept_span/build_pilot.py",
+        "src/fdr_concept_span/score_vllm.py",
+        "src/fdr_concept_span/analyze.py",
+        "tools/validate_build.py",
+        "tools/fake_scores.py",
+        "tools/inspect_donors.py",
+        "docs/研究方向建议-v2.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f2bde0ff-3626-4974-b031-801b4315a729"
+      ],
+      "createdAt": "2026-12-06T03:43:34.466Z",
+      "updatedAt": "2026-12-06T03:43:34.466Z",
+      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "revision": 1,
+      "contentHash": "2831fd6f31ecc97b83dcb54ca17f88e9135f01268613bb33eb33eb807351f184",
+      "sizeBytes": 6354,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6aaec910-4a8b-45f9-a28b-e3f99fd45c0f",
+      "title": "FDR 概念—片段 pilot：AutoDL 打分部署与环境切分（bundle 清单、召回缺口）",
+      "description": "记录本地 Windows 与 AutoDL 32G 的分工、LLM 打分 bundle 的内容/打包/回传流程、score_vllm 预检接口、本机 torch DLL 故障，以及自然模式 gold 召回 0.389 的实测缺口与后续顺序；衔接 pipeline 文档 132996c6。",
+      "status": "active",
+      "filename": "fdr-pilot-autodl-bundle-6aaec910.md",
+      "relativePath": "documents/active/fdr-pilot-autodl-bundle-6aaec910.md",
+      "sourcePaths": [
+        "src/fdr_concept_span/README.md",
+        "src/fdr_concept_span/common.py",
+        "src/fdr_concept_span/score_vllm.py",
+        "src/fdr_concept_span/build_pilot.py",
+        "tools/make_llm_bundle.py",
+        "tools/check_llm_env.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5de67f1b-9429-42ae-82ae-fb7fae762613"
+      ],
+      "createdAt": "2026-12-06T03:51:36.151Z",
+      "updatedAt": "2026-12-06T03:51:36.151Z",
+      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "revision": 1,
+      "contentHash": "3a9a860ae61c94f80cb77255ccfaf35b026b3df8fc6c0034e1fcb8f42480e60f",
+      "sizeBytes": 5383,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "087e8fa0-2f21-491e-a39f-287f23575963",
+      "title": "方向1 pilot 落地：scripts/results 重排、500 条受控切分与 AutoDL 打分交接",
+      "description": "记录 2026-12 这次重排后的最终工程状态：扁平 scripts/ 与 results/ 布局、500 条受控 pilot 的数据切分理由（STATE train gold、ToxiCN test donor、STATE test 留作 held-out）、实际产物数字、bundle/回传/分析命令与 Windows 已知问题；衔接 pipeline 文档 132996c6 与部署文档 6aaec910。",
+      "status": "active",
+      "filename": "1-pilot-scripts-results-500-autodl-087e8fa0.md",
+      "relativePath": "documents/active/1-pilot-scripts-results-500-autodl-087e8fa0.md",
+      "sourcePaths": [
+        "scripts/build_pilot.py",
+        "scripts/score_vllm.py",
+        "scripts/analyze.py",
+        "scripts/validate_build.py",
+        "scripts/make_llm_bundle.py",
+        "docs/方向1-运行说明.md",
+        "docs/方向1-具体方案.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1c92f123-4f49-4b05-8ed9-52ce0638a063"
+      ],
+      "createdAt": "2026-12-06T04:07:17.271Z",
+      "updatedAt": "2026-12-06T04:07:17.271Z",
+      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "revision": 1,
+      "contentHash": "d915d5703bdd5ad8c186714fc7c39555588bbb7c0c03f31468d9eed40b6f9217",
+      "sizeBytes": 5898,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c6c01707-e319-473f-96ee-1f6e3961b5ec",
+      "title": "方向1 打分交接（修订）：扁平 scripts、data/concepts 与 5 个前置文件",
+      "description": "记录用户明确目录约定后的最终交接状态：删除 bundle/staging/smoke，scripts 扁平 8 个脚本，concepts.csv 迁到 data/concepts；AutoDL 只需上传 5 个文件，执行纯 python 命令；含本地 analyze 命令与接口注意。为 087e8fa0 的布局/打包部分之修订，build 与证据细节仍见该文档。",
+      "status": "active",
+      "filename": "1-scripts-data-concepts-5-c6c01707.md",
+      "relativePath": "documents/active/1-scripts-data-concepts-5-c6c01707.md",
+      "sourcePaths": [
+        "scripts/score_vllm.py",
+        "scripts/common.py",
+        "scripts/check_llm_env.py",
+        "scripts/analyze.py",
+        "scripts/build_pilot.py",
+        "data/concepts/concepts.csv",
+        "results/pilot/views.jsonl",
+        "docs/方向1-运行说明.md",
+        "docs/方向1-具体方案.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-48892f76-7385-4786-bbf8-daced7ec17dc"
+      ],
+      "createdAt": "2026-12-06T04:50:09.539Z",
+      "updatedAt": "2026-12-06T04:50:09.539Z",
+      "lastAccessedAt": "2026-12-06T04:50:09.539Z",
+      "revision": 1,
+      "contentHash": "36257b841b6e49133d2d88c5fc6cd09adc14f6902df157c5c34cab05c1f253d1",
+      "sizeBytes": 5366,
+      "memoryBodyIds": []
+    }
+  ]
+}

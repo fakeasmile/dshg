@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "content": "偏好运行类交付只给两部分：需要上传/放置的前置文件清单 + 要执行的命令（优先纯 python），不要 scp/ssh 复制步骤或很详细的分步说明。",
+      "created_at": "2026-12-06T04:50:12.251Z",
+      "updated_at": "2026-12-06T04:50:12.251Z",
+      "target": "user",
+      "importance": "normal"
+    }
+  ]
+}
