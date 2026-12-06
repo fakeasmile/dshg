@@ -115,9 +115,12 @@ def load_encoder(model_path: Path):
 def encode_texts(texts: List[str], tokenizer, model, device: str, batch_size: int, max_length: int):
     import numpy as np
     import torch
+    from tqdm import tqdm
 
     out = []
-    for i in range(0, len(texts), batch_size):
+    starts = range(0, len(texts), batch_size)
+    pbar = tqdm(starts, desc="encode", unit="batch", leave=False, mininterval=1.0, disable=None)
+    for i in pbar:
         batch = texts[i: i + batch_size]
         enc = tokenizer(
             batch,
