@@ -1,7 +1,7 @@
 """Check the AutoDL LLM scoring environment before loading the 9B model.
 
 Run inside the uploaded bundle:
-    python check_llm_env.py --model_path /rpt/autodl-tmp/glm-4-9b-chat \
+    python check_llm_env.py --model_path /root/autodl-tmp/glm-4-9b-chat \
         --views views.jsonl --concepts_csv concepts.csv
 """
 from __future__ import annotations
@@ -18,7 +18,7 @@ from common import build_chat_messages, load_concepts, read_jsonl  # noqa: E402
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
-    p.add_argument("--model_path", type=Path, default=Path("/rpt/autodl-tmp/glm-4-9b-chat"))
+    p.add_argument("--model_path", type=Path, default=Path("/root/autodl-tmp/glm-4-9b-chat"))
     p.add_argument("--views", type=Path, default=Path("views.jsonl"))
     p.add_argument("--concepts_csv", type=Path, default=Path("concepts.csv"))
     return p.parse_args()

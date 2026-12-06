@@ -41,7 +41,7 @@ HUMAN_CSV = FSCBM / "xai" / "annotation" / "concept_fidelity_manual.csv"
 MODEL_DIR = FSCBM / "models" / "glm-4-9b-chat"
 
 # The 9B scorer runs on AutoDL, not on the Windows box.
-LLM_MODEL_PATH = Path("/rpt/autodl-tmp/glm-4-9b-chat")
+LLM_MODEL_PATH = Path("/root/autodl-tmp/glm-4-9b-chat")
 # The PLM used for local candidate generation / distillation lives on D:.
 LOCAL_PLM_DIR = Path(r"D:\models")
 LOCAL_PLM_PATH = LOCAL_PLM_DIR / "chinese-roberta-wwm-ext"

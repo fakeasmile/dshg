@@ -4,7 +4,7 @@ Run on the 32G AutoDL box:
     python score_vllm.py \
         --views results/pilot/views.jsonl \
         --out   results/pilot/scores.jsonl \
-        --model_path /rpt/autodl-tmp/glm-4-9b-chat
+        --model_path /root/autodl-tmp/glm-4-9b-chat
 
 The prompt, verbalizer and model-loading settings are copied from
 D:\fscbm\scripts\generate_concept_vectors.py so that m3 is comparable.
