@@ -1,4 +1,4 @@
-"""Shared utilities for FDR-controlled concept-span evidence (direction 1).
+r"""Shared utilities for FDR-controlled concept-span evidence (direction 1).
 
 Run from the workspace root, e.g.:
     python scripts\build_pilot.py --n_docs 500 --out_dir results\pilot
@@ -10,11 +10,19 @@ from __future__ import annotations
 import csv
 import json
 import math
+import os
 import random
 import re
 from collections import defaultdict
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
+
+# torch/libgomp reject non-numeric OMP_NUM_THREADS; sanitize before torch loads.
+_omp = os.environ.get("OMP_NUM_THREADS")
+if _omp is not None:
+    _s = _omp.strip()
+    if not _s.isdigit() or int(_s) <= 0:
+        os.environ.pop("OMP_NUM_THREADS", None)
 
 # ---------------------------------------------------------------------------
 # Default paths (Windows workspace). Override with CLI flags elsewhere.

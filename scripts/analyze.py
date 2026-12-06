@@ -1,10 +1,10 @@
-"""Compute mirror statistics, FDR selection and pilot metrics (direction 1).
+r"""Compute mirror statistics, FDR selection and pilot metrics (direction 1).
 
 Usage:
-    python scripts\analyze.py \
-        --docs results\pilot\docs.jsonl \
-        --candidates results\pilot\candidates.jsonl \
-        --scores results\pilot\scores.jsonl \
+    python scripts\analyze.py
+        --docs results\pilot\docs.jsonl
+        --candidates results\pilot\candidates.jsonl
+        --scores results\pilot\scores.jsonl
         --out_dir results\pilot --q 0.1
 
 The main quantities:

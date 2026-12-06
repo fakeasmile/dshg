@@ -1,4 +1,4 @@
-"""Build pilot candidates, controls, donors and variant texts for direction 1.
+r"""Build pilot candidates, controls, donors and variant texts for direction 1.
 
 Usage (Windows, from D:\dshg):
     python scripts\build_pilot.py --n_docs 500 --out_dir results\pilot

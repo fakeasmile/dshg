@@ -1,8 +1,8 @@
-"""Check the AutoDL LLM scoring environment before loading the 9B model.
+r"""Check the AutoDL LLM scoring environment before loading the 9B model.
 
-Run inside the uploaded bundle:
-    python check_llm_env.py --model_path /root/autodl-tmp/glm-4-9b-chat \
-        --views views.jsonl --concepts_csv concepts.csv
+Run from the repo root:
+    python scripts/check_llm_env.py --model_path /root/autodl-tmp/glm-4-9b-chat
+        --views results/pilot/views.jsonl --concepts_csv data/concepts/concepts.csv
 """
 from __future__ import annotations
 

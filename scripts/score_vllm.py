@@ -1,9 +1,9 @@
-"""Score variant texts with GLM-4-9B-Chat via vLLM (direction 1).
+r"""Score variant texts with GLM-4-9B-Chat via vLLM (direction 1).
 
 Run on the 32G AutoDL box:
-    python score_vllm.py \
-        --views results/pilot/views.jsonl \
-        --out   results/pilot/scores.jsonl \
+    python score_vllm.py
+        --views results/pilot/views.jsonl
+        --out   results/pilot/scores.jsonl
         --model_path /root/autodl-tmp/glm-4-9b-chat
 
 The prompt, verbalizer and model-loading settings are copied from
