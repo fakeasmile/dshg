@@ -16,7 +16,7 @@
       ],
       "createdAt": "2026-12-06T03:13:50.817Z",
       "updatedAt": "2026-12-06T03:13:50.817Z",
-      "lastAccessedAt": "2026-12-06T03:28:44.015Z",
+      "lastAccessedAt": "2026-12-06T07:33:13.621Z",
       "revision": 1,
       "contentHash": "c25f14220ee88038e03ad9f02d48b85c27568099d3943e8fd72170adad025a18",
       "sizeBytes": 7263,
@@ -39,7 +39,7 @@
       ],
       "createdAt": "2026-12-06T03:29:03.226Z",
       "updatedAt": "2026-12-06T03:29:03.226Z",
-      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "lastAccessedAt": "2026-12-06T07:49:43.081Z",
       "revision": 1,
       "contentHash": "02613b2a5a6e67caafc4d51908c0a0d50e274470a07d1034c58cf345925c6bd1",
       "sizeBytes": 7264,
@@ -68,7 +68,7 @@
       ],
       "createdAt": "2026-12-06T03:43:34.466Z",
       "updatedAt": "2026-12-06T03:43:34.466Z",
-      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "lastAccessedAt": "2026-12-06T07:49:43.081Z",
       "revision": 1,
       "contentHash": "2831fd6f31ecc97b83dcb54ca17f88e9135f01268613bb33eb33eb807351f184",
       "sizeBytes": 6354,
@@ -94,7 +94,7 @@
       ],
       "createdAt": "2026-12-06T03:51:36.151Z",
       "updatedAt": "2026-12-06T03:51:36.151Z",
-      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "lastAccessedAt": "2026-12-06T06:08:59.853Z",
       "revision": 1,
       "contentHash": "3a9a860ae61c94f80cb77255ccfaf35b026b3df8fc6c0034e1fcb8f42480e60f",
       "sizeBytes": 5383,
@@ -121,7 +121,7 @@
       ],
       "createdAt": "2026-12-06T04:07:17.271Z",
       "updatedAt": "2026-12-06T04:07:17.271Z",
-      "lastAccessedAt": "2026-12-06T04:49:47.279Z",
+      "lastAccessedAt": "2026-12-06T07:49:43.081Z",
       "revision": 1,
       "contentHash": "d915d5703bdd5ad8c186714fc7c39555588bbb7c0c03f31468d9eed40b6f9217",
       "sizeBytes": 5898,
@@ -150,10 +150,192 @@
       ],
       "createdAt": "2026-12-06T04:50:09.539Z",
       "updatedAt": "2026-12-06T04:50:09.539Z",
-      "lastAccessedAt": "2026-12-06T04:50:09.539Z",
+      "lastAccessedAt": "2026-12-06T05:24:47.556Z",
       "revision": 1,
       "contentHash": "36257b841b6e49133d2d88c5fc6cd09adc14f6902df157c5c34cab05c1f253d1",
       "sizeBytes": 5366,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8693bd6f-ecce-48ba-b723-f8e1527430b4",
+      "title": "方向1 AutoDL 打分交接（修订 3）：模型路径 /root、仓库根执行与 OMP 修复",
+      "description": "记录 2026-12 现场调试后的最终交接状态：模型路径改为 /root/autodl-tmp/glm-4-9b-chat、必须在仓库根以相对路径执行脚本、git pull 更新脚本、OMP_NUM_THREADS 与 docstring 转义修复（commit ee1c672 / 5d8f99e）；含 5 个前置文件、两条 AutoDL 命令、本地 analyze 与 Windows git 凭证故障。为 c6c01707（布局）与 087e8fa0/6aaec910（历史）的路径修订。",
+      "status": "active",
+      "filename": "1-autodl-3-root-omp-8693bd6f.md",
+      "relativePath": "documents/active/1-autodl-3-root-omp-8693bd6f.md",
+      "sourcePaths": [
+        "scripts/check_llm_env.py",
+        "scripts/score_vllm.py",
+        "scripts/common.py",
+        "docs/方向1-运行说明.md",
+        "data/concepts/concepts.csv",
+        "results/pilot/views.jsonl"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c71bb322-3615-4f19-bc2f-34c4ca270f1a"
+      ],
+      "createdAt": "2026-12-06T05:20:09.773Z",
+      "updatedAt": "2026-12-06T05:20:09.773Z",
+      "lastAccessedAt": "2026-12-06T05:24:47.556Z",
+      "revision": 1,
+      "contentHash": "636e52c249eb18a17f47ce14e6ae8d9b42e512cdf367c05663c81b6c8ea2065f",
+      "sizeBytes": 5527,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f8037fb4-8e2d-4e67-a2ce-9962e23dae42",
+      "title": "方向1 路径规约修订 4：全部脚本仓库相对默认值、免路径参数与 8 脚本审查（acd8446）",
+      "description": "记录用户要求「直接改脚本路径 + 全面代码审查」后的最终工程状态：8 个 scripts 统一以 Path(__file__).resolve().parents[1] 为仓库根、所有 CLI 路径参数改为可选默认值、AutoDL 只需 python scripts/check_llm_env.py 与 score_vllm.py、本地 analyze 免参数；含默认路径矩阵、审查验证证据、commit acd8446 与 Windows SSH 推送更正。",
+      "status": "active",
+      "filename": "1-4-8-acd8446-f8037fb4.md",
+      "relativePath": "documents/active/1-4-8-acd8446-f8037fb4.md",
+      "sourcePaths": [
+        "scripts/common.py",
+        "scripts/build_pilot.py",
+        "scripts/check_llm_env.py",
+        "scripts/score_vllm.py",
+        "scripts/analyze.py",
+        "scripts/validate_build.py",
+        "scripts/fake_scores.py",
+        "scripts/inspect_donors.py",
+        "docs/方向1-运行说明.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-82bf9b1c-43e3-4d7c-99e2-d045c5ca4382"
+      ],
+      "createdAt": "2026-12-06T05:25:11.857Z",
+      "updatedAt": "2026-12-06T05:25:11.857Z",
+      "lastAccessedAt": "2026-12-06T06:25:31.606Z",
+      "revision": 1,
+      "contentHash": "16621529cfc2dda6582f7e526816c8ba0262ee8fd9c4d6a36a564f16d0f6ad33",
+      "sizeBytes": 5469,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ba65f2f2-4e84-4492-bb99-0d0f19077950",
+      "title": "GAM-CBM 研究方案：类型化概念语法 + 中介接地的自适应 CBM（ToxiCN 有害言论）",
+      "description": "从 44 篇本地 PDF 与 twtemp 失败记录收敛出的新论文方案：概念对象改为目标—谓述关系/类型化语法，用 NIE/NDE 定义接地、忠实、完备，并以数据选择概念类型；含形式定义、方法组件、实验矩阵与失败判据。",
+      "status": "active",
+      "filename": "gam-cbm-cbm-toxicn-ba65f2f2.md",
+      "relativePath": "documents/active/gam-cbm-cbm-toxicn-ba65f2f2.md",
+      "sourcePaths": [
+        "docs/新方案-关系概念中介CBM.md",
+        "results/lit/What_s_in_the_Bottle_A_Survey_and_Roadmap_of_Concept_Bottleneck_Models_2026_5.txt",
+        "results/lit/CNTP_Exploring_Multimodal_Challenges_in_Toxic_Chinese_Detection_Taxonomy_Benchmark_and_Findings.txt"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-649e2b06-24f1-4c08-a3ec-10c56b0b96d0"
+      ],
+      "createdAt": "2026-12-06T06:09:16.870Z",
+      "updatedAt": "2026-12-06T06:09:16.870Z",
+      "lastAccessedAt": "2026-12-06T07:38:14.016Z",
+      "revision": 1,
+      "contentHash": "f6cae88de2db424b0c175de4469e5c037e7f0154cc95972081335ffb962b3392",
+      "sizeBytes": 10600,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8a2d389a-2331-490b-b5a8-8af55fc76324",
+      "title": "Stage-0 诊断：真实文本 target/predicate 抽取（提示词 v1–v3 迭代与判据）",
+      "description": "GAM-CBM 方案第一步的实测记录：TOXICN 400 条抽样、四脚本管线、9B 零样本抽取三轮提示词的量化结果与病因分析、停机判据与下一步（PLM 打分过滤）。",
+      "status": "active",
+      "filename": "stage-0-target-predicate-v1-v3-8a2d389a.md",
+      "relativePath": "documents/active/stage-0-target-predicate-v1-v3-8a2d389a.md",
+      "sourcePaths": [
+        "scripts/prepare_diag.py",
+        "scripts/make_extract_prompts.py",
+        "scripts/run_llm_extract.py",
+        "scripts/analyze_extract.py",
+        "results/diag/extract_summary.json",
+        "results/diag_v2/extract_examples.md",
+        "docs/新方案-关系概念中介CBM.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-411bb55c-dfe1-4db9-8415-f57583d63f4a"
+      ],
+      "createdAt": "2026-12-06T06:56:51.632Z",
+      "updatedAt": "2026-12-06T06:56:51.632Z",
+      "lastAccessedAt": "2026-12-06T07:33:13.621Z",
+      "revision": 1,
+      "contentHash": "ce3529e0161c089380ca0c9362424acdcfd7040bbb8207a89c9a3e597a1d4c10",
+      "sizeBytes": 4811,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4310bbf3-62fc-4bba-aa73-571618aafd48",
+      "title": "STATE 类型化概念消融：target/argument 加性成立、span-only CBM 失败与方案收敛",
+      "description": "STATE-ToxiCN 上 target/argument 特征消融、gold-span Typed CBM 上界、topic+残差化三组实测数字与泄漏诊断；结论：加性类型化概念有增量、span-only 概念测量不可用，方案收敛为 Typed Additive CBM 并保留 context-aware 最后分支。",
+      "status": "active",
+      "filename": "state-target-argument-span-only-cbm-4310bbf3.md",
+      "relativePath": "documents/active/state-target-argument-span-only-cbm-4310bbf3.md",
+      "sourcePaths": [
+        "scripts/state_cbm_upper.py",
+        "scripts/state_cbm_residual.py",
+        "results/state_cbm/summary.md",
+        "results/state_cbm_res/summary.md",
+        "docs/新方案-关系概念中介CBM.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d19fae6f-9da2-4450-845f-0992630e7ba2"
+      ],
+      "createdAt": "2026-12-06T07:33:28.756Z",
+      "updatedAt": "2026-12-06T07:33:28.756Z",
+      "lastAccessedAt": "2026-12-06T07:38:14.016Z",
+      "revision": 1,
+      "contentHash": "4e118df9339ee6ed22bdfbfec38da6c96676788c3c6468be127e0b74d7320f38",
+      "sizeBytes": 6211,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "673214c0-f98d-4c72-a5c1-c28eac355419",
+      "title": "ScAle pilot（冻结中文 RoBERTa 的分层激活缩放）:设计、代码与 Go/No-Go 判据",
+      "description": "STATE/CBM 项目在 span-only typed CBM 失败后按用户要求试的 ScAle 分支：scripts/plm_scale_probe.py 的机制、参数、输出与取舍判据；状态为代码已提交、PLM 尚未执行。衔接 4310bbf3 与 8006d657。",
+      "status": "active",
+      "filename": "scale-pilot-roberta-go-no-go-673214c0.md",
+      "relativePath": "documents/active/scale-pilot-roberta-go-no-go-673214c0.md",
+      "sourcePaths": [
+        "scripts/plm_scale_probe.py",
+        "docs/新方案-关系概念中介CBM.md",
+        "results/scale_probe",
+        "results/state_cbm_res/summary.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-52191782-d4f7-4b04-bbb8-f9bd00ce6e36"
+      ],
+      "createdAt": "2026-12-06T07:38:27.955Z",
+      "updatedAt": "2026-12-06T07:38:27.955Z",
+      "lastAccessedAt": "2026-12-06T07:49:43.081Z",
+      "revision": 1,
+      "contentHash": "0d4d44d16882ef29e5226d59c6a695c25b5079213f3e0906a3dc478fb877665d",
+      "sizeBytes": 4050,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "422653c4-c45f-48e9-89e8-a39ea0482f0b",
+      "title": "ScAle pilot v1 负结果、忠实性/数据审计与 v2 per-head 复现（TOXICN 全量）",
+      "description": "ScAle 分支的实测与审计证据：v1 per-layer pilot 的负增益数字、参考实现差异清单、ToxiCN 训练/测试与 diag 400 的重合审计表、v2 per-head + 全量 9600 的忠实复现设计与参数、单元测试与提交状态；结论是 v1 不足以否定 ScAle，最终判定待 v2 运行。衔接既有设计与判据文档 673214c0。",
+      "status": "active",
+      "filename": "scale-pilot-v1-v2-per-head-toxicn-422653c4.md",
+      "relativePath": "documents/active/scale-pilot-v1-v2-per-head-toxicn-422653c4.md",
+      "sourcePaths": [
+        "scripts/plm_scale_probe.py",
+        "scripts/plm_scale_probe_v2.py",
+        "results/scale_probe/summary.md",
+        "results/scale_probe/metrics.json",
+        "results/scale_probe/scalars.json",
+        "results/lit/scale_ft.py",
+        "docs/新方案-关系概念中介CBM.md",
+        "results/diag/samples.jsonl"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1f73ce8a-079d-473e-835e-59da0d10b766"
+      ],
+      "createdAt": "2026-12-06T07:49:54.122Z",
+      "updatedAt": "2026-12-06T07:49:54.122Z",
+      "lastAccessedAt": "2026-12-06T07:49:54.122Z",
+      "revision": 1,
+      "contentHash": "25472156b7721a83336a6e5ce2e09be9c2e1ab91a42dddcbbba8a1b502377e22",
+      "sizeBytes": 5531,
       "memoryBodyIds": []
     }
   ]

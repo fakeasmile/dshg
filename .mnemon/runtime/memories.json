@@ -7,6 +7,48 @@
       "updated_at": "2026-12-06T04:50:12.251Z",
       "target": "user",
       "importance": "normal"
+    },
+    {
+      "content": "涉及 LLM/PLM 的脚本：我只负责编写并做代码审查（compile/AST、路径与默认值、schema、小样本 dry-run 检查）后交付，不执行脚本、不加载模型；脚本一律由用户本人运行。这是始终要遵循的规则。",
+      "created_at": "2026-12-06T06:19:03.635Z",
+      "updated_at": "2026-12-06T06:19:03.635Z",
+      "target": "memory",
+      "importance": "critical"
+    },
+    {
+      "content": "工作方式硬约束（用户要求始终遵循）：涉及 LLM/PLM 的脚本只由我编写并做静态代码审查（compile/AST、路径与默认值、schema、3–5 条小样本 dry-run，不加载模型），由用户自行执行；9B 模型提示词保持简单直接——一次一个任务、约束不超过 3 条、输出短 JSON；在拿到概念/片段标签前不做 LoRA/ScAle 类微调，有标签后再启用。",
+      "created_at": "2026-12-06T06:25:36.693Z",
+      "updated_at": "2026-12-06T06:25:36.693Z",
+      "target": "memory",
+      "importance": "critical"
+    },
+    {
+      "content": "给命令时不要用反斜杠做续行，改用空格分隔参数（用户明确要求长期如此）。",
+      "created_at": "2026-12-06T06:56:42.262Z",
+      "updated_at": "2026-12-06T06:56:42.262Z",
+      "target": "user",
+      "importance": "normal"
+    },
+    {
+      "content": "长任务脚本（LLM/PLM 推理等耗时循环）必须加 tqdm 进度条，并保证不刷屏（如 leave=False、mininterval 不小于 1s）——用户的硬性要求。",
+      "created_at": "2026-12-06T07:09:31.288Z",
+      "updated_at": "2026-12-06T07:09:31.288Z",
+      "target": "memory",
+      "importance": "critical"
+    },
+    {
+      "content": "长耗时脚本必须带 tqdm 进度条，且要保证不刷屏（如 leave=False、增大 mininterval）；用户明确称这是硬性要求。",
+      "created_at": "2026-12-06T07:14:27.392Z",
+      "updated_at": "2026-12-06T07:14:27.392Z",
+      "target": "memory",
+      "importance": "critical"
+    },
+    {
+      "content": "凡是耗时长的 Python 脚本（如 PLM 编码/打分类任务）必须加 tqdm 进度条，并且保证进度输出不刷屏（例如 leave=False、限制刷新频率）；用户明确这是硬性要求。",
+      "created_at": "2026-12-06T07:27:42.777Z",
+      "updated_at": "2026-12-06T07:27:42.777Z",
+      "target": "memory",
+      "importance": "critical"
     }
   ]
 }
