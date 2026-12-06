@@ -10,9 +10,9 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 
-PROMPT = """读下面句子。找出被攻击或贬低的目标，以及攻击、贬低它的谓述（动词或短语）。
-两个片段都必须是原句中的连续文字，不要改写；谓述不超过 12 个字。
-只输出 JSON：{{"target":"...","predicate":"..."}}；如果句子没有攻击或贬低，输出 {{"target":null,"predicate":null}}。
+PROMPT = """读下面句子。只有针对身份群体（性别、种族、地域、性取向等）的侮辱、贬低或排斥才算攻击；普通争论、抱怨、骂人不算。
+找出被攻击的目标和攻击它的谓述；两个片段必须逐字来自原句，谓述不超过 12 个字。
+只输出 JSON：{{"target":"...","predicate":"..."}}；没有这种攻击就输出 {{"target":null,"predicate":null}}。
 句子：{text}"""
 
 
