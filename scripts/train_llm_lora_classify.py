@@ -90,11 +90,13 @@ class Classifier(nn.Module):
         h = out.last_hidden_state
         lengths = attention_mask.sum(dim=1).clamp_min(1) - 1
         pooled = h[torch.arange(h.size(0), device=h.device), lengths]
-        return self.head(pooled)
+        # The head is kept in fp32 for stable classification; autocast may
+        # return bf16 hidden states, so cast explicitly.
+        return self.head(pooled.float())
 
 
 @torch.no_grad()
-def evaluate(model, loader, device: str) -> Dict[str, float]:
+def evaluate(model, loader, device: str):
     from sklearn.metrics import f1_score, roc_auc_score
 
     model.eval()
@@ -102,10 +104,19 @@ def evaluate(model, loader, device: str) -> Dict[str, float]:
     for batch in loader:
         batch = {k: v.to(device) for k, v in batch.items()}
         logits = model(batch["input_ids"], batch["attention_mask"])
-        ps.extend(torch.softmax(logits, -1)[:, 1].float().cpu().tolist())
+        ps.extend(torch.softmax(logits.float(), -1)[:, 1].cpu().tolist())
         ys.extend(batch["label"].cpu().tolist())
     pred = [1 if p >= 0.5 else 0 for p in ps]
-    return {"macro_f1": float(f1_score(ys, pred, average="macro")), "auc": float(roc_auc_score(ys, ps)), "accuracy": float(sum(int(a == b) for a, b in zip(ys, pred)) / len(ys))}
+    try:
+        auc = float(roc_auc_score(ys, ps))
+    except ValueError:
+        auc = 0.0
+    m = {
+        "macro_f1": float(f1_score(ys, pred, average="macro")),
+        "auc": auc,
+        "accuracy": float(sum(int(a == b) for a, b in zip(ys, pred)) / len(ys)),
+    }
+    return m, ys, ps
 
 
 def main() -> None:
@@ -149,11 +160,14 @@ def main() -> None:
     train_loader = DataLoader(DS(train_rows, tok, args.max_length), batch_size=args.batch_size, shuffle=True, collate_fn=lambda b: collate(b, tok.pad_token_id), num_workers=0)
     val_loader = DataLoader(DS(val_rows, tok, args.max_length), batch_size=args.batch_size * 2, shuffle=False, collate_fn=lambda b: collate(b, tok.pad_token_id), num_workers=0)
 
-    params = [p for p in model.parameters() if p.requires_grad]
-    optimizer = torch.optim.AdamW(params, lr=args.lr)
+    backbone_params = [p for n, p in model.named_parameters() if n.startswith("backbone.") and p.requires_grad]
+    head_params = [p for n, p in model.named_parameters() if n.startswith("head.") and p.requires_grad]
+    optimizer = torch.optim.AdamW(
+        [{"params": backbone_params, "lr": args.lr}, {"params": head_params, "lr": args.head_lr}],
+        weight_decay=0.01,
+    )
     updates = math.ceil(len(train_loader) / args.grad_accum) * args.epochs
     scheduler = get_cosine_schedule_with_warmup(optimizer, num_warmup_steps=int(updates * 0.06), num_training_steps=max(1, updates))
-    scaler = torch.amp.GradScaler("cuda", enabled=(device.type == "cuda"))
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     best = -1.0
@@ -167,16 +181,14 @@ def main() -> None:
             with torch.autocast("cuda", dtype=torch.bfloat16, enabled=(device.type == "cuda")):
                 logits = model(batch["input_ids"], batch["attention_mask"])
                 loss = nn.functional.cross_entropy(logits, batch["label"]) / args.grad_accum
-            scaler.scale(loss).backward()
+            loss.backward()
             running += float(loss.detach().cpu()) * args.grad_accum
             if step % args.grad_accum == 0 or step == len(train_loader):
-                scaler.unscale_(optimizer)
-                torch.nn.utils.clip_grad_norm_(params, 1.0)
-                scaler.step(optimizer)
-                scaler.update()
+                torch.nn.utils.clip_grad_norm_([p for p in model.parameters() if p.requires_grad], 1.0)
+                optimizer.step()
                 scheduler.step()
                 optimizer.zero_grad(set_to_none=True)
-        m = evaluate(model, val_loader, device)
+        m, ys, ps = evaluate(model, val_loader, device)
         print(f"epoch {epoch}: loss={running / max(1, len(train_loader)):.4f} val_f1={m['macro_f1']:.4f} auc={m['auc']:.4f}")
         if m["macro_f1"] > best:
             best = m["macro_f1"]
@@ -184,6 +196,9 @@ def main() -> None:
             tok.save_pretrained(args.out_dir / "adapter")
             torch.save(model.head.state_dict(), args.out_dir / "head.pt")
             (args.out_dir / "val_metrics.json").write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+            with open(args.out_dir / "val_predictions.jsonl", "w", encoding="utf-8") as f:
+                for r, y, p in zip(val_rows, ys, ps):
+                    f.write(json.dumps({"text": r["text"], "label": y, "prob": p}, ensure_ascii=False) + "\n")
     print(f"best val_f1={best:.4f}")
 
 
