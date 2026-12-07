@@ -15,7 +15,7 @@ import torch
 from torch.utils.data import DataLoader
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from train_llm_lora_classify import Classifier, DS, collate, read_jsonl  # noqa: E402
+from train_llm_lora_classify import Classifier, DS, collate, hidden_size_of, read_jsonl  # noqa: E402
 
 
 def parse_args() -> argparse.Namespace:
@@ -54,7 +54,7 @@ def main() -> None:
     tok.padding_side = "right"
     base = AutoModel.from_pretrained(str(args.base_model), trust_remote_code=True, torch_dtype=torch.bfloat16, device_map="auto")
     backbone = PeftModel.from_pretrained(base, str(args.adapter))
-    model = Classifier(backbone, base.config.hidden_size, pooling=args.pooling)
+    model = Classifier(backbone, hidden_size_of(base.config), pooling=args.pooling)
     device = next(model.backbone.parameters()).device
     model.head.to(device)
     model.head.load_state_dict(torch.load(args.head, map_location=device))

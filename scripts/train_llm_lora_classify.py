@@ -40,6 +40,20 @@ def parse_args() -> argparse.Namespace:
     return p.parse_args()
 
 
+def hidden_size_of(cfg) -> int:
+    for attr in ("hidden_size", "d_model"):
+        v = getattr(cfg, attr, None)
+        if isinstance(v, int) and v > 0:
+            return v
+    tc = getattr(cfg, "text_config", None)
+    if tc is not None:
+        for attr in ("hidden_size", "d_model"):
+            v = getattr(tc, attr, None)
+            if isinstance(v, int) and v > 0:
+                return v
+    raise ValueError("cannot infer hidden size from config")
+
+
 def read_jsonl(path: Path) -> List[Dict[str, Any]]:
     rows = []
     with open(path, "r", encoding="utf-8") as f:
@@ -148,7 +162,9 @@ def main() -> None:
         tok.pad_token = tok.eos_token
     tok.padding_side = "right"
     base = AutoModel.from_pretrained(str(args.model_path), trust_remote_code=True, torch_dtype=torch.bfloat16, device_map="auto")
-    base.config.use_cache = False
+    if hasattr(base.config, "use_cache"):
+        base.config.use_cache = False
+    hidden_size = hidden_size_of(base.config)
     cfg = LoraConfig(
         task_type=TaskType.FEATURE_EXTRACTION,
         r=args.lora_r,
@@ -158,7 +174,7 @@ def main() -> None:
         bias="none",
     )
     backbone = get_peft_model(base, cfg)
-    model = Classifier(backbone, base.config.hidden_size, pooling=args.pooling)
+    model = Classifier(backbone, hidden_size, pooling=args.pooling)
     device = next(model.backbone.parameters()).device
     model.head.to(device)
     model.backbone.print_trainable_parameters()
