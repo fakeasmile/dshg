@@ -34,6 +34,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--lora_alpha", type=int, default=32)
     p.add_argument("--lora_dropout", type=float, default=0.05)
     p.add_argument("--target_modules", type=str, default="all-linear")
+    p.add_argument("--pooling", choices=["last", "mean"], default="last")
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--dry_run", action="store_true")
     return p.parse_args()
@@ -80,16 +81,21 @@ def collate(batch: List[Dict[str, torch.Tensor]], pad_id: int) -> Dict[str, torc
 
 
 class Classifier(nn.Module):
-    def __init__(self, backbone, hidden_size: int):
+    def __init__(self, backbone, hidden_size: int, pooling: str = "last"):
         super().__init__()
         self.backbone = backbone
+        self.pooling = pooling
         self.head = nn.Linear(hidden_size, 2)
 
     def forward(self, input_ids, attention_mask):
         out = self.backbone(input_ids=input_ids, attention_mask=attention_mask)
         h = out.last_hidden_state
-        lengths = attention_mask.sum(dim=1).clamp_min(1) - 1
-        pooled = h[torch.arange(h.size(0), device=h.device), lengths]
+        if self.pooling == "mean":
+            m = attention_mask.unsqueeze(-1).float()
+            pooled = (h.float() * m).sum(dim=1) / m.sum(dim=1).clamp_min(1.0)
+        else:
+            lengths = attention_mask.sum(dim=1).clamp_min(1) - 1
+            pooled = h[torch.arange(h.size(0), device=h.device), lengths]
         # The head is kept in fp32 for stable classification; autocast may
         # return bf16 hidden states, so cast explicitly.
         return self.head(pooled.float())
@@ -152,7 +158,7 @@ def main() -> None:
         bias="none",
     )
     backbone = get_peft_model(base, cfg)
-    model = Classifier(backbone, base.config.hidden_size)
+    model = Classifier(backbone, base.config.hidden_size, pooling=args.pooling)
     device = next(model.backbone.parameters()).device
     model.head.to(device)
     model.backbone.print_trainable_parameters()
