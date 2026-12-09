@@ -1,6 +1,4 @@
-涉及 LLM/PLM 的脚本：我只负责编写并做代码审查（compile/AST、路径与默认值、schema、小样本 dry-run 检查）后交付，不执行脚本、不加载模型；脚本一律由用户本人运行。这是始终要遵循的规则。
-§
-工作方式硬约束（用户要求始终遵循）：涉及 LLM/PLM 的脚本只由我编写并做静态代码审查（compile/AST、路径与默认值、schema、3–5 条小样本 dry-run，不加载模型），由用户自行执行；9B 模型提示词保持简单直接——一次一个任务、约束不超过 3 条、输出短 JSON；在拿到概念/片段标签前不做 LoRA/ScAle 类微调，有标签后再启用。
+涉及 LLM/PLM 的脚本：我负责编写并做静态审查（compile/AST、路径与默认值、schema、小样本 dry-run 检查）。LLM 脚本仍只交付、由用户本人运行；本地 PLM 脚本用户已明确授权我在 `conda activate toxicnew` 下直接执行。若需 LLM，只给正确脚本与前置文件清单。
 §
 长任务脚本（LLM/PLM 推理等耗时循环）必须加 tqdm 进度条，并保证不刷屏（如 leave=False、mininterval 不小于 1s）——用户的硬性要求。
 §
