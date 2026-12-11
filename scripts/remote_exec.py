@@ -19,7 +19,26 @@ import paramiko
 HOST = os.environ.get("AUTODL_HOST", "connect.westc.seetacloud.com")
 PORT = int(os.environ.get("AUTODL_PORT", "56953"))
 USER = os.environ.get("AUTODL_USER", "root")
-PASS = os.environ.get("AUTODL_PASS", "")
+
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
+
+
+def _password() -> str:
+    pw = os.environ.get("AUTODL_PASS", "")
+    if pw:
+        return pw
+    local = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".tmp", "autodl_pass.txt")
+    if os.path.exists(local):
+        with open(local, encoding="utf-8") as fh:
+            return fh.read().strip()
+    return ""
+
+
+PASS = _password()
 
 
 def main() -> int:
