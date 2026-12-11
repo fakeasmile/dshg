@@ -65,14 +65,15 @@ class Head(nn.Module):
         return self.fc(self.drop(x))
 
 
-def build(model_name):
+def build(model_name, r=8, alpha=16, target_modules="q_proj,v_proj"):
     base = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.bfloat16, device_map="auto",
                                                 trust_remote_code=True)
     base.config.use_cache = False
     if hasattr(base, "gradient_checkpointing_enable"):
         base.gradient_checkpointing_enable()
         base.enable_input_require_grads()
-    cfg = LoraConfig(r=8, lora_alpha=16, target_modules=["q_proj", "v_proj"], lora_dropout=0.05,
+    tm = [m.strip() for m in target_modules.split(",") if m.strip()]
+    cfg = LoraConfig(r=r, lora_alpha=alpha, target_modules=tm, lora_dropout=0.05,
                      bias="none", task_type=TaskType.FEATURE_EXTRACTION)
     return get_peft_model(base, cfg)
 
@@ -109,6 +110,9 @@ def main():
     ap.add_argument("--bs", type=int, default=4)
     ap.add_argument("--lr", type=float, default=1e-4)
     ap.add_argument("--max_len", type=int, default=256)
+    ap.add_argument("--r", type=int, default=8)
+    ap.add_argument("--alpha", type=int, default=16)
+    ap.add_argument("--target_modules", default="q_proj,v_proj")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -129,7 +133,7 @@ def main():
     pw = np.clip(neg / np.maximum(pos, 1.0), 1.0, 20.0)
     print("pos_weight", pw, flush=True)
 
-    model = build(args.model)
+    model = build(args.model, args.r, args.alpha, args.target_modules)
     head = Head(model.config.hidden_size, N).to(next(model.parameters()).device)
     params = [p for p in model.parameters() if p.requires_grad] + list(head.parameters())
     opt = torch.optim.AdamW(params, lr=args.lr, weight_decay=0.0)

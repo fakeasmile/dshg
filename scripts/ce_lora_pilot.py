@@ -88,7 +88,11 @@ def build(model_name):
 
 
 def load_split(path, split):
-    rows = [json.loads(l) for l in open(path, encoding="utf-8")]
+    raw = open(path, encoding="utf-8").read().strip()
+    if raw.startswith("["):
+        rows = json.loads(raw)
+    else:
+        rows = [json.loads(l) for l in raw.splitlines() if l.strip()]
     return [r for r in rows if r["split"] == split]
 
 
