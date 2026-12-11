@@ -68,7 +68,7 @@
       ],
       "createdAt": "2026-12-06T03:43:34.466Z",
       "updatedAt": "2026-12-06T03:43:34.466Z",
-      "lastAccessedAt": "2026-12-09T01:00:25.311Z",
+      "lastAccessedAt": "2026-12-10T14:12:32.909Z",
       "revision": 1,
       "contentHash": "2831fd6f31ecc97b83dcb54ca17f88e9135f01268613bb33eb33eb807351f184",
       "sizeBytes": 6354,
@@ -121,7 +121,7 @@
       ],
       "createdAt": "2026-12-06T04:07:17.271Z",
       "updatedAt": "2026-12-06T04:07:17.271Z",
-      "lastAccessedAt": "2026-12-08T00:13:11.737Z",
+      "lastAccessedAt": "2026-12-10T12:39:48.038Z",
       "revision": 1,
       "contentHash": "d915d5703bdd5ad8c186714fc7c39555588bbb7c0c03f31468d9eed40b6f9217",
       "sizeBytes": 5898,
@@ -150,7 +150,7 @@
       ],
       "createdAt": "2026-12-06T04:50:09.539Z",
       "updatedAt": "2026-12-06T04:50:09.539Z",
-      "lastAccessedAt": "2026-12-08T00:13:11.737Z",
+      "lastAccessedAt": "2026-12-10T14:58:18.186Z",
       "revision": 1,
       "contentHash": "36257b841b6e49133d2d88c5fc6cd09adc14f6902df157c5c34cab05c1f253d1",
       "sizeBytes": 5366,
@@ -228,7 +228,7 @@
       ],
       "createdAt": "2026-12-06T06:09:16.870Z",
       "updatedAt": "2026-12-06T06:09:16.870Z",
-      "lastAccessedAt": "2026-12-09T01:00:25.311Z",
+      "lastAccessedAt": "2026-12-10T09:39:57.358Z",
       "revision": 1,
       "contentHash": "f6cae88de2db424b0c175de4469e5c037e7f0154cc95972081335ffb962b3392",
       "sizeBytes": 10600,
@@ -280,7 +280,7 @@
       ],
       "createdAt": "2026-12-06T07:33:28.756Z",
       "updatedAt": "2026-12-06T07:33:28.756Z",
-      "lastAccessedAt": "2026-12-08T06:35:41.920Z",
+      "lastAccessedAt": "2026-12-09T12:47:33.522Z",
       "revision": 1,
       "contentHash": "4e118df9339ee6ed22bdfbfec38da6c96676788c3c6468be127e0b74d7320f38",
       "sizeBytes": 6211,
@@ -362,7 +362,7 @@
       ],
       "createdAt": "2026-12-06T13:48:18.737Z",
       "updatedAt": "2026-12-06T13:48:18.737Z",
-      "lastAccessedAt": "2026-12-08T06:35:41.920Z",
+      "lastAccessedAt": "2026-12-09T08:04:59.678Z",
       "revision": 1,
       "contentHash": "f3a79914161161b4e1116a76642887ad1263325b22947e3d94d5d5dd95b53996",
       "sizeBytes": 6217,
@@ -390,7 +390,7 @@
       ],
       "createdAt": "2026-12-07T01:37:32.203Z",
       "updatedAt": "2026-12-07T01:37:32.203Z",
-      "lastAccessedAt": "2026-12-09T00:35:45.697Z",
+      "lastAccessedAt": "2026-12-09T03:28:37.214Z",
       "revision": 1,
       "contentHash": "8c46c9d7c5e021445cf2aef3d909474564ad02b74e3e4edd600de4833cd8f9aa",
       "sizeBytes": 6860,
@@ -466,7 +466,7 @@
       ],
       "createdAt": "2026-12-07T04:57:44.105Z",
       "updatedAt": "2026-12-07T04:57:44.105Z",
-      "lastAccessedAt": "2026-12-07T14:07:02.775Z",
+      "lastAccessedAt": "2026-12-09T03:23:39.439Z",
       "revision": 1,
       "contentHash": "425befeb83cc9bdaedd55eb0c9161577337e8e5c397385148c5f687cdcfc9595",
       "sizeBytes": 6597,
@@ -495,7 +495,7 @@
       ],
       "createdAt": "2026-12-07T05:29:15.647Z",
       "updatedAt": "2026-12-07T05:29:15.647Z",
-      "lastAccessedAt": "2026-12-08T20:40:56.955Z",
+      "lastAccessedAt": "2026-12-09T05:52:52.893Z",
       "revision": 1,
       "contentHash": "058028c53cfed817a95dc591986f787fa6ebd7e8399cc423a800b91e9a81e7dd",
       "sizeBytes": 7366,
@@ -581,7 +581,7 @@
       ],
       "createdAt": "2026-12-07T06:52:11.131Z",
       "updatedAt": "2026-12-07T06:52:11.131Z",
-      "lastAccessedAt": "2026-12-08T06:08:55.111Z",
+      "lastAccessedAt": "2026-12-10T14:12:32.909Z",
       "revision": 1,
       "contentHash": "9e198ef5c62e5a06491f3432708303c043b5c05e2ea642487c01ea2f770dedad",
       "sizeBytes": 6667,
@@ -607,7 +607,7 @@
       ],
       "createdAt": "2026-12-07T07:04:00.350Z",
       "updatedAt": "2026-12-07T07:04:00.350Z",
-      "lastAccessedAt": "2026-12-09T01:00:25.311Z",
+      "lastAccessedAt": "2026-12-09T13:07:04.572Z",
       "revision": 1,
       "contentHash": "f9c03b0ddabb46483b5016e6c09995ae5352a086a38ab84f3438d9be874be1b0",
       "sizeBytes": 10392,
@@ -636,7 +636,7 @@
       ],
       "createdAt": "2026-12-07T10:56:10.739Z",
       "updatedAt": "2026-12-07T10:56:10.739Z",
-      "lastAccessedAt": "2026-12-08T20:40:56.955Z",
+      "lastAccessedAt": "2026-12-09T13:07:04.572Z",
       "revision": 1,
       "contentHash": "a0a0bfd5ef7a50219683eecbfe848977ce4e3f0b74da7230934c117d78bab783",
       "sizeBytes": 7303,
@@ -718,7 +718,7 @@
       ],
       "createdAt": "2026-12-08T00:13:25.983Z",
       "updatedAt": "2026-12-08T00:13:25.983Z",
-      "lastAccessedAt": "2026-12-09T01:00:25.311Z",
+      "lastAccessedAt": "2026-12-10T15:19:09.100Z",
       "revision": 1,
       "contentHash": "9849bd7e50b9720502915a08ea60e0d111382ae66c04e12337c39443e7111661",
       "sizeBytes": 6276,
@@ -744,7 +744,7 @@
       ],
       "createdAt": "2026-12-08T01:33:45.684Z",
       "updatedAt": "2026-12-08T01:33:45.684Z",
-      "lastAccessedAt": "2026-12-08T06:08:55.111Z",
+      "lastAccessedAt": "2026-12-10T14:58:18.186Z",
       "revision": 1,
       "contentHash": "d9fc35db884bfa123a851b8426b648efd18d11efc0e6c8a1f4ffcbd726c362a3",
       "sizeBytes": 6690,
@@ -770,7 +770,7 @@
       ],
       "createdAt": "2026-12-08T06:09:05.116Z",
       "updatedAt": "2026-12-08T06:09:05.116Z",
-      "lastAccessedAt": "2026-12-08T20:40:56.955Z",
+      "lastAccessedAt": "2026-12-09T05:52:52.893Z",
       "revision": 1,
       "contentHash": "67413e0da168dbcd841826e48244fa895f243ecb12252bebc14a2bcacf492ae3",
       "sizeBytes": 6007,
@@ -850,7 +850,7 @@
       ],
       "createdAt": "2026-12-09T00:36:23.688Z",
       "updatedAt": "2026-12-09T00:36:23.688Z",
-      "lastAccessedAt": "2026-12-09T00:36:23.688Z",
+      "lastAccessedAt": "2026-12-10T09:26:16.970Z",
       "revision": 1,
       "contentHash": "9f33526835c1b2db1b0331e86e12314b5b2b4d523b46d7a1c911a6e6eb847b2e",
       "sizeBytes": 9334,
@@ -871,10 +871,766 @@
       ],
       "createdAt": "2026-12-09T01:00:42.617Z",
       "updatedAt": "2026-12-09T01:00:42.617Z",
-      "lastAccessedAt": "2026-12-09T01:00:42.617Z",
+      "lastAccessedAt": "2026-12-10T02:04:38.956Z",
       "revision": 1,
       "contentHash": "b5237766994080face95193e65f74c6e7053f74381c4e3133b90d751a511bfae",
       "sizeBytes": 7329,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "94d51ceb-027c-4236-9ba7-f492b7616dcf",
+      "title": "Definition-as-Head CBM：零参数定义头 + PLM/LLM 项级融合（TOXICN test 0.8417，CHSD 跨域 0.7627）",
+      "description": "定义即头部（Definition-as-Head CBM）的设计与证据：零参数定义逻辑头、type/target/expression 三项由 RoBERTa 与 Qwen3-4B+LoRA 分别接地并在项级融合、val 冻结阈值 0.595；含主结果表、金标项误差归因（1.000 vs 0.8391）、六定义不重训编辑、CHSD 跨域校准与少样本适配曲线、三条理论命题的诚实边界、动态 padding / LoRA 适配器 checkpoint 的工程经验与下一步优先级。",
+      "status": "active",
+      "filename": "definition-as-head-cbm-plm-llm-toxicn-test-0-841-94d51ceb.md",
+      "relativePath": "documents/active/definition-as-head-cbm-plm-llm-toxicn-test-0-841-94d51ceb.md",
+      "sourcePaths": [
+        "docs/RESULTS-defcbm.md",
+        "docs/THEORY-defcbm.md",
+        "docs/REPRODUCE-defcbm.md",
+        "scripts/def_cbm_v0.py",
+        "scripts/def_cbm_qwen.py",
+        "scripts/def_eval.py",
+        "scripts/def_fuse.py",
+        "scripts/def_policy.py",
+        "scripts/def_error.py",
+        "scripts/def_adapt.py",
+        "scripts/def_final.py",
+        "results/defcbm/final.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2b381fc6-7eef-4016-9824-2e4578b4e6d0"
+      ],
+      "createdAt": "2026-12-09T02:30:33.902Z",
+      "updatedAt": "2026-12-09T02:30:33.902Z",
+      "lastAccessedAt": "2026-12-09T07:13:29.669Z",
+      "revision": 1,
+      "contentHash": "95a9a1721aeb547585be49820bef87af4e3d4fd4e2f3cc9d7baeb96d97116b6c",
+      "sizeBytes": 8402,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bc858282-58ef-402a-be7b-1c177b8ce836",
+      "title": "状态化 CBM（四状态概念 + Kleene 头）：锚定综述“零值塌缩”缺口的实测与代价（TOXICN val 0.8228 / test 0.8187）",
+      "description": "在 Definition-as-Head CBM 之上把标量概念换成 {存在/不存在/否定/未定义} 状态，形式化三条命题、构造 22,644 条状态训练数据（含 14,004 否定最小对），并用诊断实验实测标量 CBM 的零值塌缩：A-vs-N AUROC 0.892→1.000、A-vs-U 0.419→0.877、86.7% 否定对被标量版判成毒性；含 F1 代价、诚实边界与下一步（状态化 Qwen 融合、一致性投影、干预三分）。",
+      "status": "active",
+      "filename": "cbm-kleene-toxicn-val-0-8228-test-0-8187-bc858282.md",
+      "relativePath": "documents/active/cbm-kleene-toxicn-val-0-8228-test-0-8187-bc858282.md",
+      "sourcePaths": [
+        "docs/RESULTS-state.md",
+        "scripts/build_state_data.py",
+        "scripts/state_cbm.py",
+        "scripts/state_diag.py",
+        "results/statecbm/st_rb.json",
+        "results/statecbm/diag.json",
+        "docs/sources/paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f244f4ab-9817-45ff-bd74-519ae5803026"
+      ],
+      "createdAt": "2026-12-09T02:54:23.141Z",
+      "updatedAt": "2026-12-09T02:54:23.141Z",
+      "lastAccessedAt": "2026-12-09T07:13:29.669Z",
+      "revision": 1,
+      "contentHash": "c392952fc0abe105410cd65061922af8f66daf720b31f398748237a03558f21f",
+      "sizeBytes": 8871,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "77a9988f-109d-4300-b8f3-0386904f097e",
+      "title": "DefCBM 概念层循环问题与重建路线：顶会 CBM 概念来源五分类、DRCD 残差发现机制、CAN 概念级裁决融合（硬约束 test ≥0.84）",
+      "description": "DefCBM 的“概念”实为 TOXICN 标注字段（循环定义，不构成 CBM）；含 2020–2026 顶会 CBM 概念来源五分类调研与文本侧“接地/验证”缺口、ToxiTrace 三段式主张结构对照、以定义槽位为基础的 DRCD（残差触发的类型化概念发现）机制与接受准则、概念级带证据裁决融合 CAN 及 2025–2026 小模型+大模型协作范式调研、实验设计与 0.84 硬约束。",
+      "status": "active",
+      "filename": "defcbm-cbm-drcd-can-test-0-84-77a9988f.md",
+      "relativePath": "documents/active/defcbm-cbm-drcd-can-test-0-84-77a9988f.md",
+      "sourcePaths": [
+        "docs/sources/paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-08db8940-75ed-42ad-b787-80ed69f09050"
+      ],
+      "createdAt": "2026-12-09T03:12:12.799Z",
+      "updatedAt": "2026-12-09T03:12:12.799Z",
+      "lastAccessedAt": "2026-12-10T16:09:43.657Z",
+      "revision": 1,
+      "contentHash": "4f1008e0a83fadcb7ebfbd17a06bc33923ac25dabfd51803acf93be0eb042bcc",
+      "sizeBytes": 13707,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "57185411-04d7-49e7-878e-a033809d3563",
+      "title": "CBM 下一阶段：小模型/大模型协作范式取舍与“无人工标注”约束（进行中）",
+      "description": "记录项目新阶段（在 Definition-as-Head CBM test 0.8417 之上继续提分）用户下达的硬约束、四类小模型+大模型协作范式的文献地图、概率级融合与 CAN 被否决的理由，以及尚未决断的“Qwen 是否每条样本在场”问题。",
+      "status": "active",
+      "filename": "cbm-57185411.md",
+      "relativePath": "documents/active/cbm-57185411.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-c1a3b0dd-ec0c-479b-bd29-d0b30faebb99"
+      ],
+      "createdAt": "2026-12-09T03:28:49.985Z",
+      "updatedAt": "2026-12-09T03:28:49.985Z",
+      "lastAccessedAt": "2026-12-09T06:18:07.779Z",
+      "revision": 1,
+      "contentHash": "53379c38075656f9bc4460a5ba80f09d7d3935814bcc74d576838d9381e6c226",
+      "sizeBytes": 5809,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "64095f46-971b-4d69-8085-fb0a7fd62b1e",
+      "title": "状态快照 2026-12-09：DefCBM 冻结为 0.8417 基线 + ActCBM 合法概念层实测上限 0.806 与失败模式",
+      "description": "DefCBM（定义即头部，test 0.8417）的冻结记录与哈希；以及言语行为构成条件 CBM（ActCBM）的完整实测：8 概念、抽取式银标、RoBERTa/Qwen 概念预测器、双模型概念层融合、审计式裁决、联合监督、潜概念容量诊断，结论是 LLM 银标概念把瓶颈封顶在 0.88 AUC / 0.806 F1，0.84 尚需人类质量概念或放宽约束。",
+      "status": "active",
+      "filename": "2026-12-09-defcbm-0-8417-actcbm-0-806-64095f46.md",
+      "relativePath": "documents/active/2026-12-09-defcbm-0-8417-actcbm-0-806-64095f46.md",
+      "sourcePaths": [
+        "docs/RESULTS-defcbm.md",
+        "results/defcbm/final.json",
+        "scripts/act_common.py",
+        "scripts/act_extract.py",
+        "scripts/act_plm.py",
+        "scripts/act_qwen.py",
+        "scripts/act_fuse2.py",
+        "results/act/fuse2.json"
+      ],
+      "sessionIds": [
+        "session-6d3993b3-53f8-4465-9d0a-5e96899e6ea5"
+      ],
+      "createdAt": "2026-12-09T06:18:31.791Z",
+      "updatedAt": "2026-12-09T06:18:31.791Z",
+      "lastAccessedAt": "2026-12-10T15:45:34.705Z",
+      "revision": 1,
+      "contentHash": "fad213e9b863b4cbdcd8b17987dc482f6dbd8268cfa263750a9f921e5b128773",
+      "sizeBytes": 8668,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5ea09b50-7bf1-499b-a116-50076bbf0920",
+      "title": "文本 CBM 的概念有效性：形式/行为分解、形式敏感性实测与一致性训练修复（ActCBM/DefCBM）",
+      "description": "记录“文本概念应按干预下不变性定义”这一研究方向的经验证据链：ActCBM/DefCBM 在拼音/同音与转述框架两类扰动下的 15 倍不对称、数据层与表示层诊断（CLS 探针 0.995）、λ=0 对照下的一致性训练修复（形式敏感度 −0.259 → +0.062）、X=realize(A,F) 形式化与论文骨架，以及 0.84 口径的批判立场和待验证风险。",
+      "status": "active",
+      "filename": "cbm-actcbm-defcbm-5ea09b50.md",
+      "relativePath": "documents/active/cbm-actcbm-defcbm-5ea09b50.md",
+      "sourcePaths": [
+        "scripts/act_inv_pilot.py",
+        "results/act/plm_v1.pt",
+        "results/act/plm_ctrl.pt",
+        "results/act/plm_inv.pt"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6a088b82-5623-4eaf-af53-a4855defacf8"
+      ],
+      "createdAt": "2026-12-09T08:05:14.431Z",
+      "updatedAt": "2026-12-09T08:05:14.431Z",
+      "lastAccessedAt": "2026-12-10T13:07:04.101Z",
+      "revision": 1,
+      "contentHash": "5af969aada480eff8b166a22880a7da1eb9026ae7e36b1ac331efb318651c41b",
+      "sizeBytes": 9056,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0a6e454f-239a-4a36-adae-71ff312fdeb7",
+      "title": "文本 CBM 升维决策：概念有效性作为任务无关判据（跨论文数字不可比核查 + 不可能性命题 + 三任务方案，A/B/C 范围待定）",
+      "description": "记录从“在 TOXICN 上追 0.84”转向“文本 CBM 概念有效性（任务无关）”的论证：CB-LLM/CT-CBM/StructCBM 三处 ACC 数字的设定差异核查、四篇文本 CBM 的验证方式共同缺口（只用标注一致率）、T⁻/T⁺ 变换与 FIE/AS 指标、F 为 A 代理时一致率指标不可认证的不可能性命题、一般化论文骨架与 A/B/C 范围取舍（待用户定）。",
+      "status": "active",
+      "filename": "cbm-a-b-c-0a6e454f.md",
+      "relativePath": "documents/active/cbm-a-b-c-0a6e454f.md",
+      "sourcePaths": [
+        "docs/sources/paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8641ff29-27ab-4b53-8a1c-66ec64891a74"
+      ],
+      "createdAt": "2026-12-09T11:47:17.639Z",
+      "updatedAt": "2026-12-09T11:47:17.639Z",
+      "lastAccessedAt": "2026-12-09T13:07:04.572Z",
+      "revision": 1,
+      "contentHash": "071d233ae3008dd9d9bfcde632c6a18ecab339ac80ad58945f7dcc02df32cc63",
+      "sizeBytes": 8764,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ac084754-b8a6-45e4-845b-37f8afa3890a",
+      "title": "文本 CBM 概念效度的“自证”缺陷：四篇顶会论文审计与可证伪协议（DIRECTION-text-cbm）",
+      "description": "CB-LLM/CT-CBM/StructCBM/CREDENCE 四篇文本 CBM 的机制与验证方式对照、自证闭环问题陈述、CT-CBM 74.5→52.1 源替换实锤、三条独立效度方法论（T-/T+、source-swap、反事实概念训练）与 SST2/AGNews 证伪实验协议、风险与下一步。",
+      "status": "active",
+      "filename": "cbm-direction-text-cbm-ac084754.md",
+      "relativePath": "documents/active/cbm-direction-text-cbm-ac084754.md",
+      "sourcePaths": [
+        "docs/DIRECTION-text-cbm.md",
+        ".tmp/pdftext_cbm/ctcbm.txt",
+        ".tmp/pdftext_cbm/credence.txt"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1b857f95-176c-4a1e-adf1-c4bba4ddfc8f"
+      ],
+      "createdAt": "2026-12-09T12:47:46.727Z",
+      "updatedAt": "2026-12-09T12:47:46.727Z",
+      "lastAccessedAt": "2026-12-10T14:58:18.186Z",
+      "revision": 1,
+      "contentHash": "d135a785b0c08913075274b173382dc0a0490e3766d4486834004deab898083c",
+      "sizeBytes": 7760,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d73bcb3d-9d52-47ea-af22-f58cca42d16d",
+      "title": "文本 CBM 清单完整性核查：九个“文本”标签论文的真实 venue、四顶会是否漏检、五篇候选补漏与检索盲区",
+      "description": "核查目标顶会（ACL/EMNLP/NeurIPS/ICML/ICLR）是否漏掉文本 CBM 论文：九篇标注“文本”论文的真实发表venue更正表（SCBM=IP&M、C3M=PAKDD、TBM=GCA=arXiv、LICEM=Machine Learning）、结论“四顶会方法论文恰为已知 4 篇无漏”、五篇候选（ECO-Concept/PluralCBM/AnyBottle/f-CBM/EssayCBM）与四篇应用邻近条目、检索覆盖与 DBLP/S2 盲区、以及待用户决定的纳入范围。",
+      "status": "active",
+      "filename": "cbm-venue-d73bcb3d.md",
+      "relativePath": "documents/active/cbm-venue-d73bcb3d.md",
+      "sourcePaths": [
+        "docs/DIRECTION-text-cbm.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-26ed7ab8-d313-4bb0-b09c-953cdc81ad33"
+      ],
+      "createdAt": "2026-12-09T13:07:16.920Z",
+      "updatedAt": "2026-12-09T13:07:16.920Z",
+      "lastAccessedAt": "2026-12-10T15:45:34.705Z",
+      "revision": 1,
+      "contentHash": "704cb96ab5b7ad926da4975796849bd50577886d15fd250db4b92d77cb9de085",
+      "sizeBytes": 6339,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6858d1d6-a8fa-434d-8f67-c511a8f4f7c5",
+      "title": "图像 CBM 前沿地图：paper.md 28 篇 + 4 篇补检、七条战线与可迁移到文本 CBM 的三件事",
+      "description": "把图像 CBM 当作文本 CBM 的前瞻性参照：paper.md 已收 28 篇（2020–2026）的战线归并、网络检索补检到的 4 篇未收录论文及其 venue、七条战线的代表工作与机制、最值得文本借用的三项机制与不可直接搬运的单元假设、建议阅读顺序，以及待用户确认的 paper.md 补录与 docs/IMAGE-CBM-FRONTIER.md 落地。",
+      "status": "active",
+      "filename": "cbm-paper-md-28-4-cbm-6858d1d6.md",
+      "relativePath": "documents/active/cbm-paper-md-28-4-cbm-6858d1d6.md",
+      "sourcePaths": [
+        "paper.md",
+        "docs/DIRECTION-text-cbm.md",
+        "docs/sources"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5546cec1-2711-40e8-a5aa-30ddd9a564af"
+      ],
+      "createdAt": "2026-12-09T13:13:15.046Z",
+      "updatedAt": "2026-12-09T13:13:15.046Z",
+      "lastAccessedAt": "2026-12-10T15:52:38.804Z",
+      "revision": 1,
+      "contentHash": "cb77d8f0140dcaf1a658498ee902345daf5ddf7fb387a86ba840ec500a36cc09",
+      "sizeBytes": 7677,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ab3ec925-fc10-479a-993b-d22a80512465",
+      "title": "文本 CBM 顶会四篇方法论文基线：机制共性、关键数字与 venue 完备性（配套 docs/TEXT-CBM-4PAPERS.md）",
+      "description": "补齐文本 CBM 的方法论文基线：CB-LLM / CT-CBM / StructCBM / CREDENCE 四篇的共同机制底座（每概念一个标量）、各自关键数字及其口径、以及\"这四篇就是 ACL/EMNLP/NeurIPS/ICML/ICLR 内文本 CBM 方法论文全集\"的 venue 完备性与其余论文的 venue 归属。图像侧战线地图、述谓/论元瓶颈方案、概念来源五分类分别见既有文档，本文件不重复。",
+      "status": "active",
+      "filename": "cbm-venue-docs-text-cbm-4papers-md-ab3ec925.md",
+      "relativePath": "documents/active/cbm-venue-docs-text-cbm-4papers-md-ab3ec925.md",
+      "sourcePaths": [
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md",
+        "README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-05f942ca-62ca-4d63-9f82-6469d71f49dc"
+      ],
+      "createdAt": "2026-12-09T13:35:24.259Z",
+      "updatedAt": "2026-12-09T13:35:24.259Z",
+      "lastAccessedAt": "2026-12-10T15:52:38.804Z",
+      "revision": 1,
+      "contentHash": "6b45397d2f2324f6c020608186cf3871595f613b31eecbdf376ee0bf163e52ef",
+      "sizeBytes": 4442,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b334d99f-c776-4e2b-af60-7d3cb23d43b1",
+      "title": "文本 CBM 研究方向决策：概念由“干预”而非“标注”定义（LLM 作为实验装置）",
+      "description": "记录本项目最终收敛的文本 CBM 研究问题（标注一致 vs 干预一致定义概念）、三条理论命题、LLM 从标注器转为造对照文本的实验者的理由、对被否决的三个相邻方向的理由，以及最小可证伪下一步；交叉引用既有四份 Document 与工作区 docs/ 文件。",
+      "status": "active",
+      "filename": "cbm-llm-b334d99f.md",
+      "relativePath": "documents/active/cbm-llm-b334d99f.md",
+      "sourcePaths": [
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md",
+        "docs/DIRECTION-text-cbm.md",
+        "docs/sources/paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-af88af47-c131-49cb-bf19-6c4a728c6e57"
+      ],
+      "createdAt": "2026-12-09T14:20:32.538Z",
+      "updatedAt": "2026-12-09T14:20:32.538Z",
+      "lastAccessedAt": "2026-12-10T14:53:13.690Z",
+      "revision": 1,
+      "contentHash": "c9cf49317823d440b75f745f5c5a8f008093046d93a385f718944a718fd46162",
+      "sizeBytes": 8200,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bd974196-2940-41b2-bdc4-e63e83c30652",
+      "title": "文本 CBM 研究问题收敛（第四轮）：概念知识的定位性与“最小适配选择器”接口",
+      "description": "记录用户在否决“干预/审计”与“组合性”两版方案后给出的方法论约束（不是审计、跳出有害言论、仅用开源小模型、LLM 取知识有质量风险、对标 ScAle 量级微调），以及由此收敛的候选研究问题：小 LLM 的概念知识是否局部化、最小门控能否读成忠实 CBM 概念层、容量—纠缠曲线；含三条理论命题、非毒性数据评测形态、风险与自我否决清单。",
+      "status": "active",
+      "filename": "cbm-bd974196.md",
+      "relativePath": "documents/active/cbm-bd974196.md",
+      "sourcePaths": [
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md",
+        "docs/DIRECTION-text-cbm.md",
+        "docs/sources/paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-3329c604-5d2e-4daa-b6ef-81d347cb9957"
+      ],
+      "createdAt": "2026-12-09T14:29:00.678Z",
+      "updatedAt": "2026-12-09T14:29:00.678Z",
+      "lastAccessedAt": "2026-12-10T13:50:31.298Z",
+      "revision": 1,
+      "contentHash": "e0038162a6e61ebc94f3a11591b77010697764a7ccc87eea47d45ad5ae46e20f",
+      "sizeBytes": 7470,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "aeebfc0c-240a-40cb-a88a-ad37caf1b059",
+      "title": "文本 CBM 方向（第五轮）：概念层头部从“线性函数类”换成信息受限的 LLM 推理器",
+      "description": "记录本轮讨论结果：干预可实现性方案因 do(C)/do(X) 概念混淆被用户判废；复习资源后确认四篇文本 CBM 头部全是线性/稀疏线性，图像侧 CBM-Suite 与 MCBM 也在攻击线性与“无瓶颈”；由此提出第五轮候选——把 c→y 换成只看得见概念列表、看不见原文的 LLM 推理器，贡献落在函数类、结构性无泄漏、充分性间隙三点，含理论三命题、实验形态、风险与“这不只是换头”的自我批评，并列出待用户拍板的决策点。",
+      "status": "active",
+      "filename": "cbm-llm-aeebfc0c.md",
+      "relativePath": "documents/active/cbm-llm-aeebfc0c.md",
+      "sourcePaths": [
+        "docs/sources/paper.md",
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md",
+        "docs/DIRECTION-text-cbm.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8a8e6b42-ab5e-4501-8418-a6169ed4f08d"
+      ],
+      "createdAt": "2026-12-10T02:04:58.983Z",
+      "updatedAt": "2026-12-10T02:04:58.983Z",
+      "lastAccessedAt": "2026-12-10T14:05:39.935Z",
+      "revision": 1,
+      "contentHash": "5d3547ee778ef9856a00f720ac42984b4ab0fcc162638c2d09fca751d2f4359d",
+      "sizeBytes": 7999,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fec787e1-aef6-43ad-8206-28f2765afafd",
+      "title": "文本 CBM 方向（六/七轮）：辖域是算子而非单元——CUB 局部性审计证据与前置验证门槛",
+      "description": "记录第五轮“LLM 当头部”被用户否决后的两轮推进：第六轮提出 (content, scope, polarity) 概念三元组与“辖域=文本 patch”的类比；用户质疑其与图像 patch 在普遍性/可测性上的可比性；第七轮调研结论为范畴错误（patch 是单元、scope 是算子），并给出 CUB 审计与 NegBERT 的具体证据、正确的图像—文本对应表，以及“先做 prevalence + 可测性前置验证，否则放弃”的判定门槛。",
+      "status": "active",
+      "filename": "cbm-cub-fec787e1.md",
+      "relativePath": "documents/active/cbm-cub-fec787e1.md",
+      "sourcePaths": [
+        "docs/sources/paper.md",
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md",
+        "docs/DIRECTION-text-cbm.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-e9b4c1e6-128b-49bd-8158-af828518079c"
+      ],
+      "createdAt": "2026-12-10T02:33:31.883Z",
+      "updatedAt": "2026-12-10T02:33:31.883Z",
+      "lastAccessedAt": "2026-12-10T02:33:31.883Z",
+      "revision": 1,
+      "contentHash": "70934297b5f344b960559ce86b7e6102b76c07830348c5f80c37be4285f57727",
+      "sizeBytes": 9288,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4a0eb7e6-5945-44ba-91cb-63d67a4e2fe2",
+      "title": "文本 CBM 逻辑图约束概念瓶颈（LC-CBM）：方向、否决清单与条件可行性",
+      "description": "记录文本 CBM 最新一轮方向收敛：为何 scope 当 patch 是范畴错误、binding/定义独立性为何被搁置，以及以图像 CBM 为参考选定的“逻辑图约束概念瓶颈”方案、三条理论骨架的诚实边界、条件可行性判定与最小可证伪 go/no-go 路径。",
+      "status": "active",
+      "filename": "cbm-lc-cbm-4a0eb7e6.md",
+      "relativePath": "documents/active/cbm-lc-cbm-4a0eb7e6.md",
+      "sourcePaths": [
+        "docs/LC-CBM-FEASIBILITY.md",
+        "docs/BINDING-PROPOSAL.md",
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-acb5fd72-8067-4a13-8388-1526368a2a78"
+      ],
+      "createdAt": "2026-12-10T09:02:16.112Z",
+      "updatedAt": "2026-12-10T09:02:16.112Z",
+      "lastAccessedAt": "2026-12-10T16:09:43.657Z",
+      "revision": 1,
+      "contentHash": "24932f8c79bfb6c413bed017fae84d24141ecd3f4a0ed4a914af210021735989",
+      "sizeBytes": 6939,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "420ff858-5087-4e07-832d-a6fbd219027a",
+      "title": "LC-CBM 撤回审查：AGAIN（ICLR 2025）/SPL 先例、四条反驳证据与「派生概念」接续问题",
+      "description": "记录 LC-CBM（文本概念瓶颈+逻辑图约束）从“条件可行”到“撤回主线”的审查证据：命题 1–3 与泄漏猜想的失效点、投影反例导致的实验设计失效、AGAIN(ICLR 2025) 与 SPL(NeurIPS 2022) 的机制覆盖、四个数据集的语义边界，以及唯一保留的接续问题“派生概念 vs 检测概念”。用于阻止重启已撤回方向。",
+      "status": "active",
+      "filename": "lc-cbm-again-iclr-2025-spl-420ff858.md",
+      "relativePath": "documents/active/lc-cbm-again-iclr-2025-spl-420ff858.md",
+      "sourcePaths": [
+        "docs/LC-CBM-FEASIBILITY.md",
+        "docs/TEXT-CBM-4PAPERS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b7942305-cb0f-47a3-b66f-37badcd353d8"
+      ],
+      "createdAt": "2026-12-10T09:19:02.044Z",
+      "updatedAt": "2026-12-10T09:19:02.044Z",
+      "lastAccessedAt": "2026-12-10T16:09:43.657Z",
+      "revision": 1,
+      "contentHash": "38fe8825f97ea3fe459693648ef8a5b78c5ecfe1908693c4bb46b77c0900c12e",
+      "sizeBytes": 6706,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9a2685f0-d093-4c16-9dd8-28f9b51a0b7a",
+      "title": "文本 CBM 撤回后的选题约束：四数据集边界、定义接地否决、概念跨任务候选",
+      "description": "记录 LC-CBM 撤回之后（2026-12-10 一轮）的新增硬约束：数据集锁定为 SST-2/AGNews/MedAbs/FinaQuery，拒绝高数据集要求方案；定义接地（definition grounding）提案因四数据集无外部定义文本而被否决；当前候选为「概念跨任务迁移」（共享概念层 + 领域特定层 + LLM 跨任务归并），状态未定。用于防止重启已否决提案。",
+      "status": "active",
+      "filename": "cbm-9a2685f0.md",
+      "relativePath": "documents/active/cbm-9a2685f0.md",
+      "sourcePaths": [
+        "docs/LC-CBM-FEASIBILITY.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f398cb7c-838a-4175-ba9f-6f8fa521cc58"
+      ],
+      "createdAt": "2026-12-10T09:26:42.518Z",
+      "updatedAt": "2026-12-10T09:26:42.518Z",
+      "lastAccessedAt": "2026-12-10T10:04:09.566Z",
+      "revision": 1,
+      "contentHash": "d4c4ba4aef1d63bdd2436cb4c0176b8c596afdda266f99cd0f49ccd6e31d69fa",
+      "sizeBytes": 6784,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6957f440-c229-45f3-9a3e-e47ea289c984",
+      "title": "文本 CBM 第三轮选题：提案准入规则、两个被撤回候选与「读者一致性」现行方案",
+      "description": "记录 `9a2685f0` 之后本轮新增的用户提案评审规则（陈述句主张、残余风险 <30% 才可提交、拒绝审计式方案、一次一问）、被撤回的「概念跨任务迁移」与「概念层标签不变性」两案及其反驳理由、当前候选「读者一致性作为训练目标」的主张与残余风险，以及本轮核实的 prior art 边界（CIB/ConSim/LangCBM）。用于避免重提已被证伪的候选，并延续现行方案。",
+      "status": "active",
+      "filename": "cbm-6957f440.md",
+      "relativePath": "documents/active/cbm-6957f440.md",
+      "sourcePaths": [
+        "docs/LC-CBM-FEASIBILITY.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-efc9fd56-7b5d-49e1-98d1-6f300188ac2a"
+      ],
+      "createdAt": "2026-12-10T10:04:37.341Z",
+      "updatedAt": "2026-12-10T10:04:37.341Z",
+      "lastAccessedAt": "2026-12-10T10:04:37.341Z",
+      "revision": 1,
+      "contentHash": "998d4e89dca5b831d13b56d69e423ea443a8996d73638dbc0ad1e70dedc0f840",
+      "sizeBytes": 7982,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c4212c82-531b-4ad5-9ccd-baff5ead2000",
+      "title": "CEBaB 读者一致性（RC-CBM）pilot：读者一致性训练被证伪，转向\"概念层解耦\"主张",
+      "description": "CEBaB 上 RC-CBM（读者一致性训练）全量 pilot 的负结果：标签 +6.6 但 aspect −7.0、head_on_gold 不变，证明是概念语义换标签精度而非可读性提升；含诊断指标、下一主张（标签梯度不得进入概念层）的预测与 30% 风险、脚本与结果路径。",
+      "status": "active",
+      "filename": "cebab-rc-cbm-pilot-c4212c82.md",
+      "relativePath": "documents/active/cebab-rc-cbm-pilot-c4212c82.md",
+      "sourcePaths": [
+        "scripts/cebab_rc_pilot.py",
+        "results/rc_pilot_full/pilot.json",
+        "results/rc_pilot_debug2/pilot.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-105cf64f-6c24-432a-8586-8054884a85a9"
+      ],
+      "createdAt": "2026-12-10T12:40:00.077Z",
+      "updatedAt": "2026-12-10T12:40:00.077Z",
+      "lastAccessedAt": "2026-12-10T14:33:34.577Z",
+      "revision": 1,
+      "contentHash": "657bc356693c9cd78e357b4388fb494a6ecea07dddcfdca30fa1c043c2764201",
+      "sizeBytes": 5398,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5942e363-d2e9-4ddb-9255-fb1b8ce35c10",
+      "title": "文本 CBM 双通道泄漏：CEBeB 读者一致性(RC)与解耦对照实验",
+      "description": "记录 CEBeB 上三组对照实验（联合 CBM / 读者一致性 RC-CBM / 解耦概念层）的完整数字与机制结论：读者一致性是泄漏通道而非可读性约束；解耦使 head_on_gold 0.703→0.883–0.891；软概念置信度仍构成第二泄漏通道（硬化后 +5.6 分只剩 +0.8）；含工程踩坑与未决的 LLM 角色问题。",
+      "status": "active",
+      "filename": "cbm-cebeb-rc-5942e363.md",
+      "relativePath": "documents/active/cbm-cebeb-rc-5942e363.md",
+      "sourcePaths": [
+        "scripts/cebab_rc_pilot.py",
+        "scripts/cebab_decouple.py",
+        "results/rc_pilot_full/pilot.json",
+        "results/decouple_full2/pilot.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c24c33ca-fcb8-4b75-add6-963d1ff7ec9d"
+      ],
+      "createdAt": "2026-12-10T13:07:23.365Z",
+      "updatedAt": "2026-12-10T13:07:23.365Z",
+      "lastAccessedAt": "2026-12-10T13:42:59.936Z",
+      "revision": 1,
+      "contentHash": "47e34914e33346d7fecbd38696a1ceafe87ed9f8541f4366e88697aff9080648",
+      "sizeBytes": 7261,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c1c05850-3442-4edd-812d-eee6bbda7281",
+      "title": "CEBaB 软人类对照：CBM“概念置信度泄漏”主张被撤回（解耦证据保留）",
+      "description": "记录 CEBaB 上软人类概念分布对照实验（LR/MLP × gold/soft-human/pred-soft/pred-hard 转置矩阵），证明软预测相对硬概念的增益主要来自去噪而非泄漏，从而撤回“概念置信度第二泄漏通道”主张；保留解耦（标签梯度不进概念层）的机制证据，并记录 shuffle 对齐踩坑与未决的 LLM 角色问题。</description> <parameter name=\"sourcePaths\">[\"scripts/cebab_soft_human.py\", \"results/soft_human/control.json\", \"scripts/cebab_decouple.py\", \"results/decouple_full2/pilot.json\", \"scripts/cebab_rc_pilot.py\", \"results/rc_pilot_full/pilot.json\"]",
+      "status": "active",
+      "filename": "cebab-cbm-c1c05850.md",
+      "relativePath": "documents/active/cebab-cbm-c1c05850.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-db86467f-8deb-4617-a145-dc8c45783817"
+      ],
+      "createdAt": "2026-12-10T13:22:02.092Z",
+      "updatedAt": "2026-12-10T13:22:02.092Z",
+      "lastAccessedAt": "2026-12-10T13:42:59.936Z",
+      "revision": 1,
+      "contentHash": "9322f9aa59274158cbb9beca86679555c5b29b36641a83b0d397813e0c9ae30a",
+      "sizeBytes": 6609,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "696f6d3d-a875-47e8-b78f-d2b41d752258",
+      "title": "文本 CBM 换对象：从\"属性\"到\"命题真值条件\"（含义代数、图像 CBM 边界、算子数据风险）",
+      "description": "记录 CEBaB 实验暂停后的一轮方向论证：以审稿人三把尺子（问题高度/方法非显然性/证据支撑主张）为准，论证文本 CBM 的抓手不是把图像 CBM 的机制迁到文本，而是换概念对象——从\"属性\"换成\"命题/真值条件\"，概念层须对保义编辑不变、对否定/引用/条件等意义算子等变（含义代数）；含图像 CBM 机制对照表、构造算子对照集的数据风险与应对、解释分布备选路线及未决抉择。前置证据见 5942e363 与 c1c05850。",
+      "status": "active",
+      "filename": "cbm-cbm-696f6d3d.md",
+      "relativePath": "documents/active/cbm-cbm-696f6d3d.md",
+      "sourcePaths": [
+        "scripts/cebab_decouple.py",
+        "scripts/cebab_soft_human.py",
+        "results/decouple_full2/pilot.json",
+        "results/soft_human/control.json",
+        "docs/paper",
+        "paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b7cfac3d-8f4e-4f8c-b48d-8afed985281f"
+      ],
+      "createdAt": "2026-12-10T13:43:15.320Z",
+      "updatedAt": "2026-12-10T13:43:15.320Z",
+      "lastAccessedAt": "2026-12-10T13:50:31.298Z",
+      "revision": 1,
+      "contentHash": "8e1dd54aa426ffc9b46bf1db9df22d124f104e8185e5f980b8a8eac113ead2e8",
+      "sizeBytes": 6751,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cd9c4196-3402-455c-9aae-7587dd86fad0",
+      "title": "图像 CBM 概念实测（属性而非 region）与文本 CBM 的“承诺瓶颈”候选机制",
+      "description": "记录一轮图像 CBM 论文与数据集调研的结论与由此产生的方向修正：图像 CBM 的概念是逐图可观察的属性、region 接地只是辅助而非定义，忠实性靠逐图金标+干预+泄漏控制；文本概念的缺口是“线索≠承诺”，据此把上一版的“含义代数/真值条件”收敛为“承诺瓶颈”（PLM 检线索、LLM 推承诺、头只读承诺），含图像-文本概念对照、与图像各机制的边界、数据软肋（CEBaB 9973 条人类反事实编辑、SST2 否定、引用/条件稀缺）、以及“解耦 vs 联合只是 Koh 2020 的 independent vs joint”的自我撤回。承接 696f6d3d、aeebfc0c、bd974196。",
+      "status": "active",
+      "filename": "cbm-region-cbm-cd9c4196.md",
+      "relativePath": "documents/active/cbm-region-cbm-cd9c4196.md",
+      "sourcePaths": [
+        "docs/TEXT-CBM-4PAPERS.md",
+        "docs/IMAGE-CBM-FRONTIER.md",
+        "docs/DIRECTION-text-cbm.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ce2edb37-b80c-4e37-84bc-6414252d9aea"
+      ],
+      "createdAt": "2026-12-10T13:50:50.395Z",
+      "updatedAt": "2026-12-10T13:50:50.395Z",
+      "lastAccessedAt": "2026-12-10T16:09:43.657Z",
+      "revision": 1,
+      "contentHash": "aba4f0c47e8451518b05e3f3069abee36d17c2ff88564a93480f4f171ca1e42e",
+      "sizeBytes": 10947,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c8724660-b1ff-4e45-8a72-bbb6c263a057",
+      "title": "图像 CBM 无「cue vs commitment」对应物的核查与文本 CBM 方向台账（承诺瓶颈收口）",
+      "description": "接续 cd9c4196 的未决项：核查图像 CBM 是否存在 cue vs commitment 对应物（否证，并给出最接近的五类相似物及区别）；重审全部候选方向形成裁决台账（含读者一致性 RC 与软人类对照的证伪数字、解耦非新机制的自我撤回）；给出承诺瓶颈的可测推论、CEBaB 分歧子集优先的 go/no-go 与风险残余。承接 cd9c4196、4a0eb7e6、aeebfc0c。",
+      "status": "active",
+      "filename": "cbm-cue-vs-commitment-cbm-c8724660.md",
+      "relativePath": "documents/active/cbm-cue-vs-commitment-cbm-c8724660.md",
+      "sourcePaths": [
+        "docs/sources/paper.md",
+        "scripts/cebab_soft_human.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-83098e24-5e27-4108-b1d5-e57f12aa5706"
+      ],
+      "createdAt": "2026-12-10T14:06:05.686Z",
+      "updatedAt": "2026-12-10T14:06:05.686Z",
+      "lastAccessedAt": "2026-12-10T14:33:34.577Z",
+      "revision": 1,
+      "contentHash": "6058b2412a67a6bbe15bbbe395fcdfd0aef782e1d52644448f3bfea9a09f4ee9",
+      "sizeBytes": 8459,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "54c6f73a-a4ab-4d20-b934-5bfe1e63044a",
+      "title": "CEBaB「线索 vs 承诺」净缺口实测：go/no-go 通过但效应量仅 ~15%（承诺瓶颈证据）",
+      "description": "执行 c8724660 方向台账留的 go/no-go：在 CEBaB 上量出「线索 ≠ 人类承诺」的分歧子集规模与失败率。含两个独立测量（子句窗口 VADER 分歧子集 14.8%；基于人类反事实编辑的净缺口，极性 14–20%、方向 27–37%）、监督承诺层 89.6% 跟随率对照、三类污染的定性判读、以及「效应量不足以支撑强主张」的结论收窄。复现脚本与结果路径：scripts/cebab_cue_commitment.py、scripts/cebab_edit_pairs.py、results/cue_commitment_clause、results/edit_pairs。承接 c8724660、cd9c4196。",
+      "status": "active",
+      "filename": "cebab-vs-go-no-go-15-54c6f73a.md",
+      "relativePath": "documents/active/cebab-vs-go-no-go-15-54c6f73a.md",
+      "sourcePaths": [
+        "scripts/cebab_cue_commitment.py",
+        "scripts/cebab_edit_pairs.py",
+        "results/cue_commitment_clause/cue_commitment.json",
+        "results/edit_pairs/edit_pairs.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1fa343fd-61fe-47f5-b07c-069fe3436195"
+      ],
+      "createdAt": "2026-12-10T14:12:54.502Z",
+      "updatedAt": "2026-12-10T14:12:54.502Z",
+      "lastAccessedAt": "2026-12-10T14:33:34.577Z",
+      "revision": 1,
+      "contentHash": "68a17ef037a351e1426b6fa1cc0af388d47708f0a5302764c696c8043e326930",
+      "sizeBytes": 8586,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8a2554a8-9012-468c-89d9-df43249de188",
+      "title": "承诺方向在 SST2/CEBaB 上被公平对照证伪：强线索基线追平、子句≈全段（p=0.909）",
+      "description": "关闭 54c6f73a 遗留的两个未完成项，并追加决定性对照：SST2 RoBERTa 强线索基线（test 93.96%）零样本追平 CEBaB 监督承诺模型；同骨干同监督下「只给 aspect 子句」vs「整段 review」为 0.9322 vs 0.9311、McNemar p=0.909。含 SST2 否定子集复现、数据脏度/线索覆盖率、以及「更高准确率 ≠ 机制增益」的三重混淆与公平对照协议。承接 54c6f73a、c8724660、cd9c4196。",
+      "status": "active",
+      "filename": "sst2-cebab-p-0-909-8a2554a8.md",
+      "relativePath": "documents/active/sst2-cebab-p-0-909-8a2554a8.md",
+      "sourcePaths": [
+        "scripts/cebab_same_subset.py",
+        "scripts/sst2_negation_cue.py",
+        "scripts/sst2_train_cue.py",
+        "scripts/cebab_strong_cue.py",
+        "scripts/cebab_clause_model.py",
+        "scripts/cebab_edit_pairs.py",
+        "scripts/cebab_cue_commitment.py",
+        "results/edit_pairs/edit_pairs.json",
+        "results/sst2_negation/cue.json",
+        "results/cue_model/roberta_sst2.pt"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b36f6b45-a92f-444e-b5a6-afaf1ff76fbb"
+      ],
+      "createdAt": "2026-12-10T14:33:50.640Z",
+      "updatedAt": "2026-12-10T14:33:50.640Z",
+      "lastAccessedAt": "2026-12-10T14:33:50.640Z",
+      "revision": 1,
+      "contentHash": "228ca4385d78dab9a2fa72050112849a27d6eb60ea772910909557fae09c8496",
+      "sizeBytes": 8398,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5478a205-6c72-4341-b3b3-a843df492d4f",
+      "title": "文本 CBM “承诺/上下文”方向的公平对照证伪、prior art 占位排查与心理测量学候选（含用户本轮约束）",
+      "description": "记录一轮完整证据链：同一骨干同一 CEBaB 监督下子句 vs 全段模型（0.9322 vs 0.9311，McNemar p=0.909）证伪承诺/上下文增益；12 个“动问题”候选的 prior art 与残余风险；读者一致性/置信度泄漏/承诺三条被堵死；docs/paper 四篇跨领域方法论清单；Dawid-Skene pilot（0.829/0.894/0.913）与“LLM 作为可校准测量仪器”候选（风险 35–40%）及用户本轮研究判断标准。",
+      "status": "active",
+      "filename": "cbm-prior-art-5478a205.md",
+      "relativePath": "documents/active/cbm-prior-art-5478a205.md",
+      "sourcePaths": [
+        "scripts/cebab_clause_model.py",
+        "scripts/cebab_ds_pilot.py",
+        "docs/paper",
+        "docs/sources/paper.md",
+        "docs/DIRECTION-text-cbm.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-46a25896-8404-4e16-a533-bb8cfc7c0800"
+      ],
+      "createdAt": "2026-12-10T14:53:42.356Z",
+      "updatedAt": "2026-12-10T14:53:42.356Z",
+      "lastAccessedAt": "2026-12-10T14:53:42.356Z",
+      "revision": 1,
+      "contentHash": "e82a32b153806673b9f3b04c86df60a9e9893e1f326564375d408df6ee7a65d0",
+      "sizeBytes": 9955,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fca8f586-bf4e-4f3f-88e6-0a9ab24b841a",
+      "title": "文本 CBM 方向扫描记录：零新增标注约束下的顶会覆盖矩阵与已排除方向（DIRECTION-scan）",
+      "description": "记录一轮文本 CBM 方向扫描的完整排查结果：用户的质量门槛与“不允许任何人工标注”硬约束、CEBaB 上 Dawid-Skene 测量 pilot 数字（0.829/0.894/0.913，DS 仅比软标签高 1.9 点）、10 条候选方向及其顶会覆盖者与排除理由、以及“用户指 gap 或放松一个约束”的待决交接点。衔接 ac084754、494b3539、8006d657。",
+      "status": "active",
+      "filename": "cbm-direction-scan-fca8f586.md",
+      "relativePath": "documents/active/cbm-direction-scan-fca8f586.md",
+      "sourcePaths": [
+        "scripts/cebab_ds_pilot.py",
+        "paper.md",
+        "docs/paper"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a1c6093a-2683-4083-b9d3-8482da66841a"
+      ],
+      "createdAt": "2026-12-10T14:58:36.156Z",
+      "updatedAt": "2026-12-10T14:58:36.156Z",
+      "lastAccessedAt": "2026-12-10T14:58:36.156Z",
+      "revision": 1,
+      "contentHash": "b200d1142b9da245b4441e94ce5165e614947d5a518a3a01216a05be3e743e58",
+      "sizeBytes": 6537,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "59eeb92f-9e64-44a7-8e03-1b8c3118380a",
+      "title": "2026 顶会 CBM 批量精读：22 篇篇目、来源可得性、会议归属更正与环境访问限制",
+      "description": "记录 ICLR/ICML/NeurIPS 2026 共 22 篇 CBM 论文的精读批次：篇目短名、全文/摘要/posters 的取材口径、PGCM=ICML、HypCBM/MOSAIC=NeurIPS、UCBM=TMLR 的归属更正、OpenReview 403 与 ICLR 429 的绕行路径，以及九段笔记模板与 paper.md 追加约定。",
+      "status": "active",
+      "filename": "2026-cbm-22-59eeb92f.md",
+      "relativePath": "documents/active/2026-cbm-22-59eeb92f.md",
+      "sourcePaths": [
+        "docs/sources/paper.md",
+        "docs/sources/cbm2026/iclr2026.md",
+        "docs/sources/cbm2026/icml2026.md",
+        "docs/sources/cbm2026/neurips2026.md",
+        "scripts/append_2026_notes.py",
+        "scripts/clean_2026_notes.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-14cf52bf-0815-47d6-8f9c-627f978abd90"
+      ],
+      "createdAt": "2026-12-10T15:19:25.407Z",
+      "updatedAt": "2026-12-10T15:19:25.407Z",
+      "lastAccessedAt": "2026-12-10T15:52:38.804Z",
+      "revision": 1,
+      "contentHash": "8bf0be80f66b153fb9d9b2f19b16d73a3cc99d4ac6f95c4da0c8408d95d6682b",
+      "sizeBytes": 6768,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "46817503-3a91-4f70-9a47-fe9cc453702f",
+      "title": "2026 CBM 文献摘要库（docs/2026-CBM-DIGEST.md）：32 篇/34 条、PDF 补全 9 篇与 3 篇缺全文缺口",
+      "description": "记录 2026 年 CBM 文献回顾摘要库的成品位置与结构（32 篇唯一论文/34 条记录、按 ICLR/ICML/NeurIPS/Workshops 分组、每篇四行摘要）、用户补交 docs/2026/ 下 9 篇 PDF 后的取材口径、八条主线清单，以及 PSCBM/REC-CBM/MolCBM 三篇仍只有摘要或截断全文的缺口与补齐优先级。",
+      "status": "active",
+      "filename": "2026-cbm-docs-2026-cbm-digest-md-32-34-pdf-9-3-46817503.md",
+      "relativePath": "documents/active/2026-cbm-docs-2026-cbm-digest-md-32-34-pdf-9-3-46817503.md",
+      "sourcePaths": [
+        "docs/2026-CBM-DIGEST.md",
+        "docs/2026",
+        "docs/sources/cbm2026"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-63af5fa2-630a-4e15-89ae-a2bcd2421148"
+      ],
+      "createdAt": "2026-12-10T15:45:43.647Z",
+      "updatedAt": "2026-12-10T15:45:43.647Z",
+      "lastAccessedAt": "2026-12-10T15:52:38.804Z",
+      "revision": 1,
+      "contentHash": "65723566af7e23df75e03fd66396dfb82592229268935c606ce6f0c21952513b",
+      "sizeBytes": 3497,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7e8ff078-a9ff-4832-bb0c-a1f4749fc91c",
+      "title": "文本 CBM 在 NeurIPS/ICML/ICLR 的历年分布：仅 2 篇纯文本（纳入/排除清单与选题含义）",
+      "description": "记录一次针对 NeurIPS/ICML/ICLR 历年文本概念瓶颈（text CBM）的盘点调查：纳入 3 篇（其中纯文本仅 2 篇）、易误算的排除项及其真实 venue、稀缺性的解释（文本 CBM 主场不在三大 ML 会议、三大会议 CBM 是 method-first）以及对选题定位（一般 ML 机制 + 文本实例）的含义与遗留不确定项。",
+      "status": "active",
+      "filename": "cbm-neurips-icml-iclr-2-7e8ff078.md",
+      "relativePath": "documents/active/cbm-neurips-icml-iclr-2-7e8ff078.md",
+      "sourcePaths": [
+        "docs/TEXT-CBM-TOP-VENUES.md",
+        "docs/sources/paper.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c5589c05-dfa1-459b-9c5e-66dda75816f4"
+      ],
+      "createdAt": "2026-12-10T16:09:54.531Z",
+      "updatedAt": "2026-12-10T16:09:54.531Z",
+      "lastAccessedAt": "2026-12-10T16:09:54.531Z",
+      "revision": 1,
+      "contentHash": "b6227ab66c2e58d502b7c91c05a5541826b47122775ec1b279d87c773bac0a58",
+      "sizeBytes": 5300,
       "memoryBodyIds": []
     }
   ]
